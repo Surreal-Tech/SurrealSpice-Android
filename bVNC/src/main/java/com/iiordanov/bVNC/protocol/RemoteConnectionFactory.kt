@@ -34,7 +34,10 @@ class RemoteConnectionFactory(
 
     fun build(): RemoteConnection {
         val remoteConnection: RemoteConnection
-        if (isSpice) {
+        if (isSpice && isProxmox) {
+            remoteConnection =
+                RemoteProxmoxConnection(context, connection, viewable, hideKeyboardAndExtraKeys)
+        } else if (isSpice) {
             remoteConnection =
                 RemoteSpiceConnection(context, connection, viewable, hideKeyboardAndExtraKeys)
         } else if (isRdp) {

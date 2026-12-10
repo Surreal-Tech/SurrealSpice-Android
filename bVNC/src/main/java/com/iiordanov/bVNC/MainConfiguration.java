@@ -246,13 +246,14 @@ public abstract class MainConfiguration extends AppCompatActivity {
                 selectedConnType = itemIndex;
                 selected.setConnectionType(selectedConnType);
                 selected.save(MainConfiguration.this);
-                if (selectedConnType == Constants.CONN_TYPE_PLAIN) {
-                    setVisibilityOfSshWidgets(View.GONE);
-                } else if (selectedConnType == Constants.CONN_TYPE_SSH) {
+                if (selectedConnType == Constants.CONN_TYPE_SSH) {
                     setVisibilityOfSshWidgets(View.VISIBLE);
                     setIpTextToLocalhostIfEmpty();
+                } else {
+                    setVisibilityOfSshWidgets(View.GONE);
                 }
                 updateViewFromSelected();
+                onConnectionTypeChanged(itemIndex);
             }
 
             @Override
@@ -304,6 +305,10 @@ public abstract class MainConfiguration extends AppCompatActivity {
         }
     }
 
+
+    protected void onConnectionTypeChanged(int itemIndex) {
+        // Subclasses can adjust type-specific fields after the common handler completes.
+    }
 
     void setConnectionTypeSpinnerAdapter(int arrayId) {
         Log.d(TAG, "setConnectionTypeSpinnerAdapter called");

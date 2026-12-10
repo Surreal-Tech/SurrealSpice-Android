@@ -31,7 +31,7 @@ import android.widget.LinearLayout.LayoutParams;
 
 import com.iiordanov.bVNC.ConnectionBean;
 import com.iiordanov.bVNC.Database;
-import com.iiordanov.bVNC.aSPICE;
+import com.iiordanov.bVNC.SurrealSpice;
 import com.iiordanov.bVNC.Utils;
 import com.morpheusly.common.Utilities;
 import com.undatech.remoteClientUi.R;
@@ -43,7 +43,7 @@ import com.undatech.remoteClientUi.R;
 public class ImportTlsCaDialog extends AlertDialog {
     public static final int IMPORT_CA_REQUEST = 0;
     private static final String DOC_URL = "http://spice-space.org/page/SSLConnection";
-    private aSPICE mainConfigPage;
+    private SurrealSpice mainConfigPage;
     private ConnectionBean selected;
     private EditText certSubject;
     private EditText caCert;
@@ -57,7 +57,7 @@ public class ImportTlsCaDialog extends AlertDialog {
     public ImportTlsCaDialog(Context context, Database database) {
         super(context);
         setOwnerActivity((Activity) context);
-        mainConfigPage = (aSPICE) context;
+        mainConfigPage = (SurrealSpice) context;
         selected = mainConfigPage.getCurrentConnection();
         this.database = database;
     }

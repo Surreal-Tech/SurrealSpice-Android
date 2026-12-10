@@ -90,7 +90,7 @@
     <string name="ad_donate_text3">Si vous souhaitez soutenir davantage le projet, suivez les liens ci-dessous pour accéder aux applications clientes pour : </string>
     <string name="ad_donate_text_vnc">Le projet open source a besoin de votre soutien ! Faites un don en achetant bVNC Pro. Voir ci-dessous les liens vers bVNC Pro et nos autres applications.</string>
     <string name="ad_donate_text_rdp">Le projet open source a besoin de votre soutien ! Faites un don en achetant aRDP Pro, qui prend en charge la redirection audio. Voir ci-dessous les liens vers aRDP Pro et nos autres applications.</string>
-    <string name="ad_donate_text_spice">Pour les connexions Proxmox et oVirt, veuillez soutenir le projet en achetant Opaque ou aSPICE Pro. La version gratuite de aSPICE ne prend en charge que les connexions directes aux machines virtuelles KVM. Voir ci-dessous les liens vers Opaque et aSPICE Pro, ainsi que nos autres applications.</string>
+    <string name="ad_donate_text_spice">Pour les connexions Proxmox et oVirt, veuillez soutenir le projet en achetant Opaque ou SurrealSpice Pro. La version gratuite de SurrealSpice ne prend en charge que les connexions directes aux machines virtuelles KVM. Voir ci-dessous les liens vers Opaque et SurrealSpice Pro, ainsi que nos autres applications.</string>
 
     <string name="address_caption">Serveur VNC</string>
     <string name="address_caption_hint">Serveur VNC</string>
@@ -491,7 +491,7 @@ Si vous cherchez un gain de performance rapide, essayez de régler le mode coule
     <string name="pro_feature_intro">Il semble que vous utilisiez une fonctionnalité Pro. Veuillez soutenir le projet en achetant la version Pro qui prend en charge cette fonctionnalité. Veuillez consulter la boîte de dialogue d\'introduction pour les liens vers l\'application correcte.</string>
     <string name="pro_feature_generic">Il semble que vous utilisiez une fonctionnalité Pro. Veuillez soutenir le projet en achetant la version Pro qui prend en charge cette fonctionnalité. Un lien vers la version Pro est disponible dans la boîte de dialogue de démarrage.</string>
     <string name="pro_feature_rdp">Il semble que vous ayez essayé d\'ouvrir un fichier .rdp qui est une fonctionnalité Pro. Veuillez soutenir le projet en achetant aRDP Pro, qui prend en charge les fichiers .rdp. Un lien vers la version aRDP Pro est disponible dans la boîte de dialogue de démarrage.</string>
-    <string name="pro_feature_spice">Il semble que vous ayez essayé d\'ouvrir un fichier .vv. Si vous souhaitez enregistrer des connexions à Proxmox ou oVirt directement dans l\'application et également ouvrir des fichiers .vv, envisagez d\'acheter Opaque. Si vous n\'avez besoin que de la prise en charge des fichiers .vv, vous pouvez obtenir aSPICE Pro. Trouvez des liens vers les deux applications dans la boîte de dialogue de démarrage.</string>
+    <string name="pro_feature_spice">Il semble que vous ayez essayé d\'ouvrir un fichier .vv. Si vous souhaitez enregistrer des connexions à Proxmox ou oVirt directement dans l\'application et également ouvrir des fichiers .vv, envisagez d\'acheter Opaque. Si vous n\'avez besoin que de la prise en charge des fichiers .vv, vous pouvez obtenir SurrealSpice Pro. Trouvez des liens vers les deux applications dans la boîte de dialogue de démarrage.</string>
 
     <string name="rdp_address_caption_hint">Serveur RDP</string>
     <string name="rdp_adv_console_mode">Mode console</string>
@@ -691,10 +691,10 @@ Lorsque vous ajoutez ou modifiez une connexion, vous verrez une page de configur
         <item>@string/connection_type_spice_over_ssh</item>
     </string-array>
     <string name="spice_intro_text">
-Merci de soutenir aSPICE et les logiciels open source en général ! Pour obtenir de l\'aide sur l\'utilisation de aSPICE, consultez les éléments d\'aide dans le menu et la description de l\'application dans la boutique.
+Merci de soutenir SurrealSpice et les logiciels open source en général ! Pour obtenir de l\'aide sur l\'utilisation de SurrealSpice, consultez les éléments d\'aide dans le menu et la description de l\'application dans la boutique.
 &lt;br&gt;
 &lt;br&gt;
-La liste actuelle des fonctionnalités de aSPICE comprend :
+La liste actuelle des fonctionnalités de SurrealSpice comprend :
 &lt;br&gt;
 - SPICE simple, SPICE tunnélisé via SSH.
 &lt;br&gt;
@@ -744,7 +744,7 @@ Problèmes connus :
 - L\'envoi de texte n\'envoie pas certains symboles.
 &lt;br&gt;
 </string>
-    <string name="spice_intro_title">aSPICE : client SPICE intuitif et sécurisé</string>
+    <string name="spice_intro_title">SurrealSpice : client SPICE intuitif et sécurisé</string>
     <string name="spice_connection_screen_help_text" tools:ignore="TypographyOther">"
 Lorsque vous ajoutez ou modifiez une connexion, vous verrez une page de configuration de connexion. Vous pouvez y configurer une nouvelle connexion SPICE ou en choisir une préexistante. En haut se trouve un bouton qui vous permet d\'enregistrer la connexion. En dessous se trouve la configuration de votre connexion.
 

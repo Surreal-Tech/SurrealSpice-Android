@@ -5,7 +5,7 @@
     <string name="pref_keyboard_type_label_TYPE_NULL">За умовчанням (TYPE_NULL)</string>
     <string name="ad_donate_text2">Версія Pro дозволяє вимкнути це діалогове вікно та надає доступ до додаткових функцій.</string>
     <string name="snap_one_to_one">Масштабування 1:1</string>
-    <string name="spice_intro_title">aSPICE: інтуїтивно зрозумілий, безпечний клієнт SPICE</string>
+    <string name="spice_intro_title">SurrealSpice: інтуїтивно зрозумілий, безпечний клієнт SPICE</string>
     <string name="auto_x_title">Налаштувати AutoX</string>
     <string name="error_ovirt_auth_failure">Помилка автентифікації. Перевірте наданий користувач і пароль.</string>
     <string name="ad_donate_text1">Торкніться тут, щоб підтримати проект невеликою пожертвою, купивши версію Pro.</string>
@@ -468,7 +468,7 @@
     <string name="no_application_to_handle_vpn">Це підключення налаштовано на запуск VPN через зовнішню програму. Щоб запустити його, потрібно встановити програму на зразок Morpheusly.</string>
     <string name="port_caption_ssh">Порт SSH</string>
     <string name="arrow_down">Стрілка вниз</string>
-    <string name="pro_feature_spice">Схоже, ви намагалися відкрити файл .vv. Якщо ви бажаєте зберегти підключення до Proxmox або oVirt безпосередньо в програмі, а також хочете відкривати файли .vv, подумайте про придбання Opaque. Якщо вам потрібна лише підтримка файлів .vv, ви можете отримати aSPICE Pro. Знайдіть посилання на обидві програми в початковому діалоговому вікні.</string>
+    <string name="pro_feature_spice">Схоже, ви намагалися відкрити файл .vv. Якщо ви бажаєте зберегти підключення до Proxmox або oVirt безпосередньо в програмі, а також хочете відкривати файли .vv, подумайте про придбання Opaque. Якщо вам потрібна лише підтримка файлів .vv, ви можете отримати SurrealSpice Pro. Знайдіть посилання на обидві програми в початковому діалоговому вікні.</string>
     <string name="error_vnc_unable_to_connect">Підключення до сервера VNC не вдалося з причини:</string>
     <string name="rdp_password_hint">Пароль RDP</string>
     <string name="custom_ca_paste">Вставте (якщо не імпортуєте) CA сюди</string>
@@ -481,7 +481,7 @@
     <string name="single_right">Режим перетягування правою кнопкою миші - проведіть пальцем, щоб перетягнути/вибрати, підніміть палець, щоб зупинити</string>
     <string name="error_ssh_pwd_auth_fail">Не вдалося автентифікуватися на сервері SSH за допомогою пароля. Перевірте своє ім’я користувача SSH і пароль SSH.</string>
     <string name="select_vm_title">Виберіть Віртуальна машина</string>
-    <string name="ad_donate_text_spice">Для підключень Proxmox і oVirt, будь ласка, пожертвуйте на проект, купивши Opaque або aSPICE Pro. Безкоштовна версія aSPICE підтримує лише пряме підключення до віртуальних машин KVM. Нижче наведено посилання на Opaque та aSPICE Pro, а також інші наші програми.</string>
+    <string name="ad_donate_text_spice">Для підключень Proxmox і oVirt, будь ласка, пожертвуйте на проект, купивши Opaque або SurrealSpice Pro. Безкоштовна версія SurrealSpice підтримує лише пряме підключення до віртуальних машин KVM. Нижче наведено посилання на Opaque та SurrealSpice Pro, а також інші наші програми.</string>
     <string name="enter_password">Будь ласка, введіть пароль</string>
     <string name="main_screen_help_text">Після запуску програми відображається екран із збереженими підключеннями.
 
@@ -597,10 +597,10 @@
 - Поверніть D-Pad: На телефонах, підключених до Bluetooth-клавіатури, може знадобитися повернути D-Pad клавіатури проти годинникової стрілки, щоб надсилати правильні вказівки."</string>
     <string name="master_password_enable">🔒 Увімкніть головний пароль</string>
     <string name="new_list_button">Новий список</string>
-    <string name="spice_intro_text">Дякуємо за підтримку aSPICE та програмного забезпечення з відкритим кодом загалом!Щоб отримати довідку щодо використання aSPICE, перегляньте пункти довідки в меню та опис програми на ринку.
+    <string name="spice_intro_text">Дякуємо за підтримку SurrealSpice та програмного забезпечення з відкритим кодом загалом!Щоб отримати довідку щодо використання SurrealSpice, перегляньте пункти довідки в меню та опис програми на ринку.
 &lt;br&gt;
 &lt;br&gt;
-Поточний список функцій aSPICE включає:
+Поточний список функцій SurrealSpice включає:
 &lt;br&gt;
 - Звичайний SPICE, SPICE, тунельований через SSH.
 &lt;br&gt;

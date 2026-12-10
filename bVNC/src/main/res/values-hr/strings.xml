@@ -90,7 +90,7 @@
     <string name="ad_donate_text3">Ako biste željeli dalje podržati projekt, slijedite sljedeće veze za klijentske aplikacije: </string>
     <string name="ad_donate_text_vnc">Projekt otvorenog koda treba vašu podršku! Donirajte nam kupnjom bVNC Pro. Pogledajte dolje veze na bVNC Pro i naše ostale aplikacije.</string>
     <string name="ad_donate_text_rdp">Projekt otvorenog koda treba vašu podršku! Donirajte nam kupnjom aRDP Pro koji podržava preusmjeravanje zvuka. Pogledajte dolje veze na aRDP Pro i naše ostale aplikacije.</string>
-    <string name="ad_donate_text_spice">Za Proxmox i oVirt veze, donirajte projektu kupnjom Opaque ili aSPICE Pro. Besplatna verzija aSPICE podržava samo izravne veze na KVM virtualne strojeve. Pogledajte dolje veze na Opaque i aSPICE Pro, kao i naše ostale aplikacije.</string>
+    <string name="ad_donate_text_spice">Za Proxmox i oVirt veze, donirajte projektu kupnjom Opaque ili SurrealSpice Pro. Besplatna verzija SurrealSpice podržava samo izravne veze na KVM virtualne strojeve. Pogledajte dolje veze na Opaque i SurrealSpice Pro, kao i naše ostale aplikacije.</string>
 
     <string name="address_caption">VNC poslužitelj</string>
     <string name="address_caption_hint">VNC poslužitelj</string>
@@ -491,7 +491,7 @@ Ako tražite brzo poboljšanje performansi, pokušajte postaviti način boja na 
     <string name="pro_feature_intro">Čini se da koristite Pro značajku. Podržite projekt kupnjom Pro verzije koja podržava ovu značajku. Provjerite uvodni dijalog za veze na ispravnu aplikaciju.</string>
     <string name="pro_feature_generic">Čini se da koristite Pro značajku. Podržite projekt kupnjom Pro verzije koja podržava ovu značajku. Veza na Pro verziju dostupna je u uvodnom dijalogu.</string>
     <string name="pro_feature_rdp">Izgleda da ste pokušali otvoriti .rdp datoteku što je Pro značajka. Podržite projekt kupnjom aRDP Pro koji podržava .rdp datoteke. Veza na aRDP Pro verziju dostupna je u uvodnom dijalogu.</string>
-    <string name="pro_feature_spice">Izgleda da ste pokušali otvoriti .vv datoteku. Ako biste željeli spremati veze na Proxmox ili oVirt izravno u aplikaciji i otvarati .vv datoteke, razmislite o kupnji Opaque. Ako trebate samo podršku za .vv datoteke, možete nabaviti aSPICE Pro. Pronađite veze na obje aplikacije u uvodnom dijalogu.</string>
+    <string name="pro_feature_spice">Izgleda da ste pokušali otvoriti .vv datoteku. Ako biste željeli spremati veze na Proxmox ili oVirt izravno u aplikaciji i otvarati .vv datoteke, razmislite o kupnji Opaque. Ako trebate samo podršku za .vv datoteke, možete nabaviti SurrealSpice Pro. Pronađite veze na obje aplikacije u uvodnom dijalogu.</string>
 
     <string name="rdp_address_caption_hint">RDP poslužitelj</string>
     <string name="rdp_adv_console_mode">Konzolni način</string>
@@ -691,10 +691,10 @@ Kada dodajete ili uređujete vezu, vidjet ćete stranicu za konfiguraciju veze. 
         <item>@string/connection_type_spice_over_ssh</item>
     </string-array>
     <string name="spice_intro_text">
-Hvala vam što podržavate aSPICE i softver otvorenog koda općenito! Za pomoć pri korištenju aSPICE-a pogledajte stavke Pomoć u izborniku i opis aplikacije u tržištu.
+Hvala vam što podržavate SurrealSpice i softver otvorenog koda općenito! Za pomoć pri korištenju SurrealSpice-a pogledajte stavke Pomoć u izborniku i opis aplikacije u tržištu.
 &lt;br&gt;
 &lt;br&gt;
-Trenutni popis aSPICE značajki uključuje:
+Trenutni popis SurrealSpice značajki uključuje:
 &lt;br&gt;
 - Obični SPICE, SPICE tuneliran preko SSH-a.
 &lt;br&gt;
@@ -744,7 +744,7 @@ Poznati problemi:
 - Slanje teksta ne šalje neke simbole.
 &lt;br&gt;
 </string>
-    <string name="spice_intro_title">aSPICE: Intuitivni, sigurni SPICE klijent</string>
+    <string name="spice_intro_title">SurrealSpice: Intuitivni, sigurni SPICE klijent</string>
     <string name="spice_connection_screen_help_text" tools:ignore="TypographyOther">"
 Kada dodajete ili uređujete vezu, vidjet ćete stranicu za konfiguraciju veze. Ovdje možete postaviti novu SPICE vezu ili odabrati postojeću. Na vrhu je gumb koji vam omogućuje spremanje veze. Ispod toga je mjesto gdje konfigurirate svoju vezu.
 

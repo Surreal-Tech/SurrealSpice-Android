@@ -3,7 +3,7 @@
 SKIP_BUILD=false
 
 function usage () {
-  echo "$0 bVNC|freebVNC|aSPICE|freeaSPICE|aRDP|freeaRDP|CustomVncAnyPackageName|\
+  echo "$0 bVNC|freebVNC|SurrealSpice|freeSurrealSpice|aRDP|freeaRDP|CustomVncAnyPackageName|\
 CustomRdpAnyPackageName|CustomSpiceAnyPackageName|libs|remoteClientLib|Opaque /path/to/your/android/sdk"
   exit 1
 }
@@ -51,7 +51,7 @@ PRJ="$1"
 export ANDROID_SDK="$2"
 
 if [[ "$PRJ" != "bVNC" && "$PRJ" != "freebVNC" \
-  && "$PRJ" != "aSPICE" && "$PRJ" != "freeaSPICE" \
+  && "$PRJ" != "SurrealSpice" && "$PRJ" != "freeSurrealSpice" \
   && "$PRJ" != "aRDP" && "$PRJ" != "freeaRDP" \
   && "$PRJ" =~ "^Custom.*" \
   && "$PRJ" != "libs" && "$PRJ" != "remoteClientLib" \

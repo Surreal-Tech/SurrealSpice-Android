@@ -636,7 +636,7 @@ build)
     build_freerdp
 
     echo
-    echo "Now you can run ndk-build if building aSPICE."
+    echo "Now you can run ndk-build if building SurrealSpice."
     echo
     echo "Run the following command:"
     echo "cd ../../ ; ndk-build"

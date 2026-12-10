@@ -38,6 +38,15 @@
                     android:layout_height="wrap_content"
                     android:entries="@array/connection_types" />
 
+                <TextView
+                    android:id="@+id/proxmoxApiTokenHelp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="6dp"
+                    android:text="@string/proxmox_api_token_help"
+                    android:textAppearance="?android:attr/textAppearanceSmall"
+                    android:visibility="gone" />
+
                 <com.google.android.material.textfield.TextInputLayout
                     style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
                     android:layout_width="match_parent"
@@ -83,14 +92,15 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:hint="@string/connection_setup_user">
+                    android:hint="@string/connection_setup_user"
+                    app:endIconMode="password_toggle">
 
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/user"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:imeOptions="actionNext"
-                        android:inputType="textVisiblePassword"
+                        android:inputType="textPassword"
                         android:nextFocusDown="@+id/password"
                         android:singleLine="true" />
 

@@ -90,7 +90,7 @@
     <string name="ad_donate_text3">Jos haluat tukea projektia edelleen, seuraa seuraavia linkkejä asiakasohjelmiin: </string>
     <string name="ad_donate_text_vnc">Avoimen lähdekoodin projekti tarvitsee tukeasi! Lahjoita meille ostamalla bVNC Pro. Katso alla linkit bVNC Prohon ja muihin sovelluksiimme.</string>
     <string name="ad_donate_text_rdp">Avoimen lähdekoodin projekti tarvitsee tukeasi! Lahjoita meille ostamalla aRDP Pro, joka tukee äänenohjausta. Katso alla linkit aRDP Prohon ja muihin sovelluksiimme.</string>
-    <string name="ad_donate_text_spice">Proxmox- ja oVirt-yhteyksiä varten lahjoita projektille ostamalla Opaque tai aSPICE Pro. aSPICE:n ilmaisversio tukee vain suoria yhteyksiä KVM-virtuaalikoneisiin. Katso alla linkit Opaqueen ja aSPICE Prohon sekä muihin sovelluksiimme.</string>
+    <string name="ad_donate_text_spice">Proxmox- ja oVirt-yhteyksiä varten lahjoita projektille ostamalla Opaque tai SurrealSpice Pro. SurrealSpice:n ilmaisversio tukee vain suoria yhteyksiä KVM-virtuaalikoneisiin. Katso alla linkit Opaqueen ja SurrealSpice Prohon sekä muihin sovelluksiimme.</string>
 
     <string name="address_caption">VNC Server</string>
     <string name="address_caption_hint">VNC Server</string>
@@ -491,7 +491,7 @@ Jos etsit nopeaa suorituskyvyn parannusta, yritä asettaa Väritila pienempään
     <string name="pro_feature_intro">Näyttää siltä, että käytät Pro-ominaisuutta. Tue projektia ostamalla Pro-versio, jossa on tuki tähän ominaisuuteen. Tarkista aloitusvalintaikkuna linkkejä varten oikeaan sovellukseen.</string>
     <string name="pro_feature_generic">Näyttää siltä, että käytät Pro-ominaisuutta. Tue projektia ostamalla Pro-versio, jossa on tuki tähän ominaisuuteen. Linkki Pro-versioon löytyy aloitusvalintaikkunasta.</string>
     <string name="pro_feature_rdp">Näyttää siltä, että yritit avata .rdp-tiedoston, joka on Pro-ominaisuus. Tue projektia ostamalla aRDP Pro, joka tukee .rdp-tiedostoja. Linkki aRDP Pro -versioon löytyy aloitusvalintaikkunasta.</string>
-    <string name="pro_feature_spice">Näyttää siltä, että yritit avata .vv-tiedoston. Jos haluat tallentaa yhteyksiä Proxmoxiin tai oVirtiin suoraan sovellukseen ja avata myös .vv-tiedostoja, harkitse Opaquen ostamista. Jos tarvitset vain .vv-tiedostotukea, voit hankkia aSPICE Pron. Löydät linkit molempiin sovelluksiin aloitusvalintaikkunasta.</string>
+    <string name="pro_feature_spice">Näyttää siltä, että yritit avata .vv-tiedoston. Jos haluat tallentaa yhteyksiä Proxmoxiin tai oVirtiin suoraan sovellukseen ja avata myös .vv-tiedostoja, harkitse Opaquen ostamista. Jos tarvitset vain .vv-tiedostotukea, voit hankkia SurrealSpice Pron. Löydät linkit molempiin sovelluksiin aloitusvalintaikkunasta.</string>
 
     <string name="rdp_address_caption_hint">RDP Server</string>
     <string name="rdp_adv_console_mode">Konsolitila</string>
@@ -691,10 +691,10 @@ Kun lisäät tai muokkaat yhteyttä, näet yhteyden määrityssivun. Täällä v
         <item>@string/connection_type_spice_over_ssh</item>
     </string-array>
     <string name="spice_intro_text">
-Kiitos aSPICE:n ja avoimen lähdekoodin ohjelmistojen tukemisesta yleensä! Apua aSPICE:n käyttöön löytyy valikon Ohje-kohdista ja sovelluksen kuvauksesta kaupassa.
+Kiitos SurrealSpice:n ja avoimen lähdekoodin ohjelmistojen tukemisesta yleensä! Apua SurrealSpice:n käyttöön löytyy valikon Ohje-kohdista ja sovelluksen kuvauksesta kaupassa.
 &lt;br&gt;
 &lt;br&gt;
-Nykyinen luettelo aSPICE:n ominaisuuksista sisältää:
+Nykyinen luettelo SurrealSpice:n ominaisuuksista sisältää:
 &lt;br&gt;
 - Tavallinen SPICE, SPICE tunneloitu SSH:n kautta.
 &lt;br&gt;
@@ -744,7 +744,7 @@ Tunnetut ongelmat:
 - Lähetä teksti ei lähetä joitakin symboleja.
 &lt;br&gt;
 </string>
-    <string name="spice_intro_title">aSPICE: Intuitiivinen, turvallinen SPICE-asiakas</string>
+    <string name="spice_intro_title">SurrealSpice: Intuitiivinen, turvallinen SPICE-asiakas</string>
     <string name="spice_connection_screen_help_text" tools:ignore="TypographyOther">"
 Kun lisäät tai muokkaat yhteyttä, näet yhteyden määrityssivun. Täällä voit asettaa uuden SPICE-yhteyden tai valita olemassa olevan. Yläosassa on painike, jonka avulla voit tallentaa yhteyden. Sen alla konfiguroit yhteytesi.
 

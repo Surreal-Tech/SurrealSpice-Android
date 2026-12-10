@@ -103,7 +103,7 @@ public final class ShortcutHelper {
         if (Utils.isRdp(context)) {
             resId = R.drawable.icon_ardp;
         } else if (Utils.isSpice(context)) {
-            resId = R.drawable.icon_aspice;
+            resId = R.drawable.icon_surrealspice;
         }
         return IconCompat.createWithResource(context, resId);
     }

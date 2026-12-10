@@ -103,7 +103,8 @@ public class Utils {
     public static String[] standardPackageNames = {
             "com.iiordanov.bVNC", "com.iiordanov.freebVNC",
             "com.iiordanov.aRDP", "com.iiordanov.freeaRDP",
-            "com.iiordanov.aSPICE", "com.iiordanov.freeaSPICE"
+            "com.surrealtech.surrealspice", "com.surrealtech.surrealspice.free",
+            "com.surrealtech.surrealspice"
     };
     private static AlertDialog alertDialog;
 
@@ -408,7 +409,7 @@ public class Utils {
         } else if (isRdp(context)) {
             return aRDP.class;
         } else if (isSpice(context)) {
-            return aSPICE.class;
+            return SurrealSpice.class;
         } else {
             throw new IllegalArgumentException("Could not find appropriate connection setup activity class for package " + packageName);
         }
@@ -704,7 +705,7 @@ public class Utils {
         try {
             String packageName = Utils.pName(context);
             PackageInfo pInfo = context.getPackageManager().getPackageInfo(packageName, 0);
-            result = pInfo.versionName + "_" + pInfo.versionCode;
+            result = pInfo.versionName;
             Log.d(TAG, "Version of " + packageName + " is " + result);
         } catch (PackageManager.NameNotFoundException e) {
             Log.e(TAG, Log.getStackTraceString(e));

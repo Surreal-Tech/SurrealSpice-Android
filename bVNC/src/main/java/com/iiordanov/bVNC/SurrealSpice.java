@@ -53,16 +53,22 @@ import java.io.PrintWriter;
 import java.util.List;
 
 /**
- * aSPICE is the Activity for setting up SPICE connections.
+ * SurrealSpice is the Activity for setting up SPICE connections.
  */
-public class aSPICE extends MainConfiguration {
-    private final static String TAG = "aSPICE";
+public class SurrealSpice extends MainConfiguration {
+    private final static String TAG = "SurrealSpice";
 
     private EditText tlsPort;
     private Spinner spinnerGeometry;
     private CompoundButton checkboxEnableSound;
     private Spinner layoutMapSpinner = null;
+    private EditText proxmoxUser;
+    private EditText proxmoxVmId;
+    private View proxmoxUserLayout;
+    private View proxmoxVmLayout;
+    private TextView proxmoxApiTokenHelp;
     private List<String> spinnerArray = null;
+    private boolean userFieldModified = false;
 
     @Override
     public void onCreate(Bundle icicle) {
@@ -73,7 +79,7 @@ public class aSPICE extends MainConfiguration {
 
         Button buttonImportCa = findViewById(R.id.buttonImportCa);
         buttonImportCa.setOnClickListener(view -> {
-            aSPICE.this.updateSelectedFromView();
+            SurrealSpice.this.updateSelectedFromView();
             showDialog(R.layout.import_tls_ca_dialog);
         });
 
@@ -106,7 +112,27 @@ public class aSPICE extends MainConfiguration {
         adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
         // Apply the adapter to the spinner
         layoutMapSpinner.setAdapter(adapter);
-        setConnectionTypeSpinnerAdapter(R.array.spice_connection_type);
+        proxmoxUser = findViewById(R.id.proxmoxUser);
+        proxmoxUser.addTextChangedListener(new android.text.TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {}
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) {
+                userFieldModified = true;
+            }
+            @Override
+            public void afterTextChanged(android.text.Editable s) {}
+        });
+        proxmoxVmId = findViewById(R.id.proxmoxVmId);
+        proxmoxUserLayout = findViewById(R.id.proxmoxUserLayout);
+        proxmoxVmLayout = findViewById(R.id.proxmoxVmLayout);
+        proxmoxApiTokenHelp = findViewById(R.id.proxmoxApiTokenHelp);
+
+        ArrayAdapter<CharSequence> connectionTypeAdapter = new ArrayAdapter<>(this, R.layout.connection_list_entry);
+        connectionTypeAdapter.setDropDownViewResource(R.layout.connection_list_entry);
+        connectionTypeAdapter.addAll(getResources().getTextArray(R.array.spice_connection_type));
+        connectionTypeAdapter.add(getString(R.string.connection_type_pve));
+        connectionType.setAdapter(connectionTypeAdapter);
     }
 
     /*
@@ -156,6 +182,29 @@ public class aSPICE extends MainConfiguration {
             selection = spinnerArray.indexOf(Constants.DEFAULT_LAYOUT_MAP);
         }
         layoutMapSpinner.setSelection(selection);
+        proxmoxUser.setText("");
+        proxmoxUser.setHint(R.string.user_hidden_hint);
+        userFieldModified = false;
+        proxmoxVmId.setText(selected.getVmname());
+        updateProxmoxFields(selectedConnType);
+    }
+
+    @Override
+    protected void onConnectionTypeChanged(int itemIndex) {
+        updateProxmoxFields(itemIndex);
+    }
+
+    private void updateProxmoxFields(int itemIndex) {
+        boolean isProxmox = itemIndex == 2;
+        proxmoxApiTokenHelp.setVisibility(isProxmox ? View.VISIBLE : View.GONE);
+        proxmoxUserLayout.setVisibility(isProxmox ? View.VISIBLE : View.GONE);
+        proxmoxVmLayout.setVisibility(isProxmox ? View.VISIBLE : View.GONE);
+        if (isProxmox && selected != null) {
+            selected.setConnectionTypeString(getString(R.string.connection_type_pve));
+            if ("5900".equals(portText.getText().toString())) {
+                portText.setText("8006");
+            }
+        }
     }
 
     private void writeCaToFileIfNotThere(String caCertData) {
@@ -196,6 +245,15 @@ public class aSPICE extends MainConfiguration {
         }
         selected.setRdpResType(spinnerGeometry.getSelectedItemPosition());
         selected.setEnableSound(checkboxEnableSound.isChecked());
+        if (userFieldModified) {
+            selected.setUserName(proxmoxUser.getText().toString().trim());
+        }
+        selected.setVmname(proxmoxVmId.getText().toString().trim());
+
+        // API token secret must be saved for Proxmox API token mode to work
+        if (selectedConnType == 2 && !passwordText.getText().toString().isEmpty()) {
+            selected.setKeepPassword(true);
+        }
 
         if (layoutMapSpinner != null) {
             TextView layoutMapSelection = (TextView) layoutMapSpinner.getSelectedView();

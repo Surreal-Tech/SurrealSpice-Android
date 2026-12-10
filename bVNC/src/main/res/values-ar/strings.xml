@@ -90,7 +90,7 @@
     <string name="ad_donate_text3">إذا كنت ترغب في دعم المشروع أكثر، اتبع الروابط التالية لتطبيقات العملاء: </string>
     <string name="ad_donate_text_vnc">المشروع مفتوح المصدر يحتاج دعمك! تبرع لنا بشراء bVNC Pro. انظر أدناه لروابط bVNC Pro وتطبيقاتنا الأخرى.</string>
     <string name="ad_donate_text_rdp">المشروع مفتوح المصدر يحتاج دعمك! تبرع لنا بشراء aRDP Pro، الذي يدعم إعادة توجيه الصوت. انظر أدناه لروابط aRDP Pro وتطبيقاتنا الأخرى.</string>
-    <string name="ad_donate_text_spice">لاتصالات Proxmox وoVirt، يرجى التبرع للمشروع بشراء Opaque أو aSPICE Pro. النسخة المجانية من aSPICE تدعم فقط الاتصالات المباشرة بالأجهزة الافتراضية KVM. انظر أدناه لروابط Opaque وaSPICE Pro وتطبيقاتنا الأخرى.</string>
+    <string name="ad_donate_text_spice">لاتصالات Proxmox وoVirt، يرجى التبرع للمشروع بشراء Opaque أو SurrealSpice Pro. النسخة المجانية من SurrealSpice تدعم فقط الاتصالات المباشرة بالأجهزة الافتراضية KVM. انظر أدناه لروابط Opaque وSurrealSpice Pro وتطبيقاتنا الأخرى.</string>
 
     <string name="address_caption">خادم VNC</string>
     <string name="address_caption_hint">خادم VNC</string>
@@ -491,7 +491,7 @@
     <string name="pro_feature_intro">يبدو أنك تستخدم ميزة من النسخة المدفوعة. يرجى دعم المشروع بشراء النسخة المدفوعة التي تدعم هذه الميزة. يرجى مراجعة حوار المقدمة لروابط التطبيق الصحيح.</string>
     <string name="pro_feature_generic">يبدو أنك تستخدم ميزة من النسخة المدفوعة. يرجى دعم المشروع بشراء النسخة المدفوعة التي تدعم هذه الميزة. رابط النسخة المدفوعة متاح في حوار البداية.</string>
     <string name="pro_feature_rdp">يبدو أنك حاولت فتح ملف .rdp وهي ميزة من النسخة المدفوعة. يرجى دعم المشروع بشراء aRDP Pro، الذي يدعم ملفات .rdp. رابط نسخة aRDP Pro متاح في حوار البداية.</string>
-    <string name="pro_feature_spice">يبدو أنك حاولت فتح ملف .vv. إذا أردت حفظ الاتصالات بـ Proxmox أو oVirt مباشرة في التطبيق وفتح ملفات .vv أيضاً، فكّر في شراء Opaque. إذا كنت تحتاج فقط دعم ملفات .vv، يمكنك الحصول على aSPICE Pro. اعثر على روابط كلا التطبيقين في حوار البداية.</string>
+    <string name="pro_feature_spice">يبدو أنك حاولت فتح ملف .vv. إذا أردت حفظ الاتصالات بـ Proxmox أو oVirt مباشرة في التطبيق وفتح ملفات .vv أيضاً، فكّر في شراء Opaque. إذا كنت تحتاج فقط دعم ملفات .vv، يمكنك الحصول على SurrealSpice Pro. اعثر على روابط كلا التطبيقين في حوار البداية.</string>
 
     <string name="rdp_address_caption_hint">خادم RDP</string>
     <string name="rdp_adv_console_mode">وضع وحدة التحكم</string>
@@ -691,10 +691,10 @@
         <item>@string/connection_type_spice_over_ssh</item>
     </string-array>
     <string name="spice_intro_text">
-شكراً لدعمك لـ aSPICE والبرمجيات مفتوحة المصدر بشكل عام! للمساعدة في استخدام aSPICE، انظر عناصر المساعدة في القائمة وشرح التطبيق في المتجر.
+شكراً لدعمك لـ SurrealSpice والبرمجيات مفتوحة المصدر بشكل عام! للمساعدة في استخدام SurrealSpice، انظر عناصر المساعدة في القائمة وشرح التطبيق في المتجر.
 &lt;br&gt;
 &lt;br&gt;
-القائمة الحالية لميزات aSPICE تتضمن:
+القائمة الحالية لميزات SurrealSpice تتضمن:
 &lt;br&gt;
 - SPICE عادي، SPICE عبر نفق SSH.
 &lt;br&gt;
@@ -744,7 +744,7 @@
 - إرسال النص لا يرسل بعض الرموز.
 &lt;br&gt;
 </string>
-    <string name="spice_intro_title">aSPICE: عميل SPICE بديهي وآمن</string>
+    <string name="spice_intro_title">SurrealSpice: عميل SPICE بديهي وآمن</string>
     <string name="spice_connection_screen_help_text" tools:ignore="TypographyOther">"
 عند إضافة اتصال أو تعديله، سترى صفحة ضبط الاتصال. هنا يمكنك إعداد اتصال SPICE جديد، أو اختيار اتصال موجود مسبقاً. في الأعلى يوجد زر يتيح لك حفظ الاتصال. بعد ذلك تجد مكان ضبط اتصالك.
 

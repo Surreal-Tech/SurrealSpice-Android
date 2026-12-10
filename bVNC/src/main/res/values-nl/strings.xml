@@ -86,7 +86,7 @@
     <string name="ad_donate_text3">Als u het project verder wilt ondersteunen, volg de volgende links voor links naar client-apps voor: </string>
     <string name="ad_donate_text_vnc">Het Open Source-project heeft uw steun nodig! Doneer aan ons door bVNC Pro te kopen. Zie hieronder voor links naar bVNC Pro en onze andere apps.</string>
     <string name="ad_donate_text_rdp">Het Open Source-project heeft uw steun nodig! Doneer aan ons door aRDP Pro te kopen, dat geluidsomleiding ondersteunt. Zie hieronder voor links naar aRDP Pro en onze andere apps.</string>
-    <string name="ad_donate_text_spice">Voor Proxmox- en oVirt-verbindingen kunt u het project steunen door Opaque of aSPICE Pro te kopen. De gratis versie van aSPICE ondersteunt alleen directe verbindingen met KVM virtuele machines. Zie hieronder voor links naar Opaque en aSPICE Pro, evenals onze andere apps.</string>
+    <string name="ad_donate_text_spice">Voor Proxmox- en oVirt-verbindingen kunt u het project steunen door Opaque of SurrealSpice Pro te kopen. De gratis versie van SurrealSpice ondersteunt alleen directe verbindingen met KVM virtuele machines. Zie hieronder voor links naar Opaque en SurrealSpice Pro, evenals onze andere apps.</string>
 
     <string name="address_caption">VNC-server</string>
     <string name="address_caption_hint">VNC-server</string>
@@ -455,7 +455,7 @@ Als u op zoek bent naar een snelle prestatieverbetering, probeer dan de Kleurmod
     <string name="pro_feature_intro">Het lijkt erop dat u een Pro-functie gebruikt. Steun het project door de Pro-versie te kopen die ondersteuning heeft voor deze functie. Raadpleeg het introdialoogvenster voor links naar de juiste app.</string>
     <string name="pro_feature_generic">Het lijkt erop dat u een Pro-functie gebruikt. Steun het project door de Pro-versie te kopen die ondersteuning heeft voor deze functie. Een link naar de Pro-versie is beschikbaar in het startdialoogvenster.</string>
     <string name="pro_feature_rdp">Het lijkt erop dat u een .rdp-bestand probeerde te openen, wat een Pro-functie is. Steun het project door aRDP Pro te kopen, dat .rdp-bestanden ondersteunt. Een link naar de aRDP Pro-versie is beschikbaar in het startdialoogvenster.</string>
-    <string name="pro_feature_spice">Het lijkt erop dat u een .vv-bestand probeerde te openen. Als u verbindingen met Proxmox of oVirt direct in de app wilt opslaan en ook .vv-bestanden wilt openen, overweeg dan Opaque te kopen. Als u alleen .vv-bestandsondersteuning nodig heeft, kunt u aSPICE Pro krijgen. Vind links naar beide apps in het startdialoogvenster.</string>
+    <string name="pro_feature_spice">Het lijkt erop dat u een .vv-bestand probeerde te openen. Als u verbindingen met Proxmox of oVirt direct in de app wilt opslaan en ook .vv-bestanden wilt openen, overweeg dan Opaque te kopen. Als u alleen .vv-bestandsondersteuning nodig heeft, kunt u SurrealSpice Pro krijgen. Vind links naar beide apps in het startdialoogvenster.</string>
 
     <string name="rdp_address_caption_hint">RDP-server</string>
     <string name="rdp_adv_console_mode">Consolemodus</string>
@@ -617,10 +617,10 @@ Wanneer u een verbinding toevoegt of bewerkt, ziet u een verbindingsconfiguratie
     <string name="spice_ca_file_not_found">Bestand niet gevonden. Voer een geldige bestandsnaam in het tekstveld in (bijv. /sdcard/ca-cert.pem).</string>
     <string name="cert_subject">Certificaatonderwerp</string>
     <string name="spice_intro_text">
-Bedankt voor het ondersteunen van aSPICE en open-source software in het algemeen! Voor hulp bij het gebruik van aSPICE, zie de Help-items in het menu en de beschrijving van de app in de markt.
+Bedankt voor het ondersteunen van SurrealSpice en open-source software in het algemeen! Voor hulp bij het gebruik van SurrealSpice, zie de Help-items in het menu en de beschrijving van de app in de markt.
 &lt;br&gt;
 &lt;br&gt;
-Huidige lijst van aSPICE-functies:
+Huidige lijst van SurrealSpice-functies:
 &lt;br&gt;
 - Gewoon SPICE, SPICE getunneld via SSH.
 &lt;br&gt;
@@ -670,7 +670,7 @@ Bekende problemen:
 - Tekst verzenden verzendt sommige symbolen niet.
 &lt;br&gt;
 </string>
-    <string name="spice_intro_title">aSPICE: Intuitieve, beveiligde SPICE-client</string>
+    <string name="spice_intro_title">SurrealSpice: Intuitieve, beveiligde SPICE-client</string>
     <string name="spice_connection_screen_help_text" tools:ignore="TypographyOther">"
 Wanneer u een verbinding toevoegt of bewerkt, ziet u een verbindingsconfiguratiepagina. Hier kunt u een nieuwe SPICE-verbinding instellen of een bestaande kiezen. Bovenaan staat een knop waarmee u de verbinding kunt opslaan. Daaronder configureert u uw verbinding.
 

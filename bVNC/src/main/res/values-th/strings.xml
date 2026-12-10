@@ -5,7 +5,7 @@
     <string name="pref_keyboard_type_label_TYPE_NULL">ค่าเริ่มต้น (TYPE_NULL)</string>
     <string name="ad_donate_text2">เวอร์ชัน Pro อนุญาตให้คุณปิดการใช้งานกล่องโต้ตอบนี้และให้คุณเข้าถึงคุณสมบัติเพิ่มเติมได้</string>
     <string name="snap_one_to_one">ซูมไปที่ 1:1</string>
-    <string name="spice_intro_title">aSPICE: ไคลเอนต์ SPICE ที่ใช้งานง่ายและปลอดภัย</string>
+    <string name="spice_intro_title">SurrealSpice: ไคลเอนต์ SPICE ที่ใช้งานง่ายและปลอดภัย</string>
     <string name="auto_x_title">กำหนดค่า AutoX</string>
     <string name="error_ovirt_auth_failure">การรับรองความถูกต้องล้มเหลวกรุณาตรวจสอบชื่อผู้ใช้และรหัสผ่านที่ให้มา</string>
     <string name="ad_donate_text1">แตะที่นี่เพื่อสนับสนุนโครงการด้วยการบริจาคเล็กน้อยโดยการซื้อเวอร์ชัน Pro</string>
@@ -467,7 +467,7 @@
     <string name="no_application_to_handle_vpn">การเชื่อมต่อนี้ได้รับการตั้งค่าให้เปิด VPN ผ่านแอปภายนอกคุณต้องติดตั้งแอปเช่น Morpheusly เพื่อเปิดใช้งาน</string>
     <string name="port_caption_ssh">เอสเอสเอชพอร์ต</string>
     <string name="arrow_down">ลูกศรลง</string>
-    <string name="pro_feature_spice">ดูเหมือนว่าคุณพยายามเปิดไฟล์ .vvหากคุณต้องการบันทึกการเชื่อมต่อกับ Proxmox หรือ oVirt ภายในแอปโดยตรงและต้องการเปิดไฟล์ .vv ด้วย ให้พิจารณาซื้อ Opaqueหากคุณต้องการเพียงการรองรับไฟล์ .vv คุณสามารถดาวน์โหลด aSPICE Pro ได้ค้นหาลิงก์ไปยังทั้งสองแอปในกล่องโต้ตอบเริ่มต้น</string>
+    <string name="pro_feature_spice">ดูเหมือนว่าคุณพยายามเปิดไฟล์ .vvหากคุณต้องการบันทึกการเชื่อมต่อกับ Proxmox หรือ oVirt ภายในแอปโดยตรงและต้องการเปิดไฟล์ .vv ด้วย ให้พิจารณาซื้อ Opaqueหากคุณต้องการเพียงการรองรับไฟล์ .vv คุณสามารถดาวน์โหลด SurrealSpice Pro ได้ค้นหาลิงก์ไปยังทั้งสองแอปในกล่องโต้ตอบเริ่มต้น</string>
     <string name="error_vnc_unable_to_connect">การเชื่อมต่อกับเซิร์ฟเวอร์ VNC ล้มเหลวด้วยเหตุผล:</string>
     <string name="rdp_password_hint">รหัสผ่าน RDP</string>
     <string name="custom_ca_paste">วาง (หากไม่ได้นำเข้า) CA ที่นี่</string>
@@ -480,7 +480,7 @@
     <string name="single_right">โหมดลากขวา - ปัดเพื่อลาก/เลือก ยกนิ้วขึ้นเพื่อหยุด</string>
     <string name="error_ssh_pwd_auth_fail">ไม่สามารถตรวจสอบสิทธิ์เซิร์ฟเวอร์ SSH ด้วยรหัสผ่านได้โปรดตรวจสอบชื่อผู้ใช้ SSH และรหัสผ่าน SSH ของคุณ</string>
     <string name="select_vm_title">เลือกเครื่องเสมือน</string>
-    <string name="ad_donate_text_spice">สำหรับการเชื่อมต่อ Proxmox และ oVirt โปรดบริจาคให้กับโครงการโดยการซื้อ Opaque หรือ aSPICE ProaSPICE เวอร์ชันฟรีรองรับการเชื่อมต่อโดยตรงกับเครื่องเสมือน KVM เท่านั้นดูด้านล่างสำหรับลิงก์ไปยัง Opaque และ aSPICE Pro รวมถึงแอปอื่นๆ ของเรา</string>
+    <string name="ad_donate_text_spice">สำหรับการเชื่อมต่อ Proxmox และ oVirt โปรดบริจาคให้กับโครงการโดยการซื้อ Opaque หรือ SurrealSpice ProSurrealSpice เวอร์ชันฟรีรองรับการเชื่อมต่อโดยตรงกับเครื่องเสมือน KVM เท่านั้นดูด้านล่างสำหรับลิงก์ไปยัง Opaque และ SurrealSpice Pro รวมถึงแอปอื่นๆ ของเรา</string>
     <string name="enter_password">กรุณากรอกรหัสผ่าน</string>
     <string name="main_screen_help_text">เมื่อเปิดแอปพลิเคชัน จะแสดงหน้าจอพร้อมการเชื่อมต่อที่บันทึกไว้
 
@@ -568,10 +568,10 @@
     <string name="vnc_connection_settings">การตั้งค่าการเชื่อมต่อ VNC</string>
     <string name="master_password_enable">🔒 เปิดใช้งานรหัสผ่านหลัก</string>
     <string name="new_list_button">รายการใหม่</string>
-    <string name="spice_intro_text">ขอบคุณสำหรับการสนับสนุน aSPICE และซอฟต์แวร์โอเพ่นซอร์สโดยทั่วไป!หากต้องการความช่วยเหลือในการใช้ aSPICE โปรดดูรายการความช่วยเหลือในเมนู และคำอธิบายของแอปในตลาด
+    <string name="spice_intro_text">ขอบคุณสำหรับการสนับสนุน SurrealSpice และซอฟต์แวร์โอเพ่นซอร์สโดยทั่วไป!หากต้องการความช่วยเหลือในการใช้ SurrealSpice โปรดดูรายการความช่วยเหลือในเมนู และคำอธิบายของแอปในตลาด
 &lt;br&gt;
 &lt;br&gt;
-รายการคุณสมบัติของ aSPICE ปัจจุบันประกอบด้วย:
+รายการคุณสมบัติของ SurrealSpice ปัจจุบันประกอบด้วย:
 &lt;br&gt;
 - SPICE ธรรมดา SPICE เจาะอุโมงค์ผ่าน SSH
 &lt;br&gt;

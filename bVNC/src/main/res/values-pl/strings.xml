@@ -6,7 +6,7 @@
     <string name="ad_donate_text3">Jeśli chciałbyś wesprzeć projekt, zajrzyj w następujące linki, aby zdobyć aplikacje dla:</string>
     <string name="ad_donate_text_vnc">Projekt open source potrzebuje Twojego wsparcia! Wesprzyj nas kupując bVNC Pro. Linki do bVNC Pro i naszych innych aplikacji znajdziesz poniżej.</string>
     <string name="ad_donate_text_rdp">Projekt open source potrzebuje Twojego wsparcia! Wesprzyj nas kupując aRDP Pro, które obsługuje przekierowanie dźwięku. Linki do aRDP Pro i naszych innych aplikacji znajdziesz poniżej.</string>
-    <string name="ad_donate_text_spice">Do połączeń z Proxmox i oVirt prosimy o wsparcie projektu poprzez zakup Opaque lub aSPICE Pro. Darmowa wersja aSPICE obsługuje tylko bezpośrednie połączenia z maszynami wirtualnymi KVM. Linki do Opaque i aSPICE Pro oraz naszych innych aplikacji znajdziesz poniżej.</string>
+    <string name="ad_donate_text_spice">Do połączeń z Proxmox i oVirt prosimy o wsparcie projektu poprzez zakup Opaque lub SurrealSpice Pro. Darmowa wersja SurrealSpice obsługuje tylko bezpośrednie połączenia z maszynami wirtualnymi KVM. Linki do Opaque i SurrealSpice Pro oraz naszych innych aplikacji znajdziesz poniżej.</string>
     <string name="ad_donate_spice_text1a">Kliknij tutaj, aby kupić Opaque i zapisywać bezpośrednie połączenia z Proxmox i oVirt. Obsługuje również pliki .vv.</string>
     <string name="ad_donate_spice_text1b">Kliknij tutaj, aby kupić wersję Pro i otwierać pliki .vv.</string>
     <string name="address_caption">Serwer VNC</string>
@@ -20,7 +20,7 @@
     <string name="arrow_left">Strzałka w lewo</string>
     <string name="arrow_right">Strzałka w prawo</string>
     <string name="arrow_up">Strzałka w górę</string>
-    <string name="aspice_app_name">aSPICE Pro</string>
+    <string name="SurrealSpice_app_name">SurrealSpice Pro</string>
     <string name="auto">Automatycznie</string>
     <string name="auto_x_cancel">Anuluj</string>
     <string name="auto_x_confirm">Potwierdź</string>
@@ -133,7 +133,7 @@
     <string name="fit_to_screen">Dopasuj do ekranu</string>
     <string name="force">Mapa bitowa pełnoekranowa</string>
     <string name="freeardp_app_name">aRDP Free</string>
-    <string name="freeaspice_app_name">aSPICE Free</string>
+    <string name="freeSurrealSpice_app_name">SurrealSpice Free</string>
     <string name="freebvnc_app_name">bVNC Free</string>
     <string name="immersive_mode_disable">Wyłącz tryb pełnoekranowy</string>
     <string name="import_export_settings">Importuj/eksportuj ustawienia</string>
@@ -261,7 +261,7 @@
         <item>\@string/connection_type_spice</item>
         <item>\@string/connection_type_spice_over_ssh</item>
     </string-array>
-    <string name="spice_intro_title">aSPICE: Intuicyjny, bezpieczny klient SPICE</string>
+    <string name="spice_intro_title">SurrealSpice: Intuicyjny, bezpieczny klient SPICE</string>
     <string name="spice_password_hint">Hasło SPICE</string>
     <string name="spice_server_empty">Pole serwera SPICE nie może być puste. Nie można połączyć.</string>
     <string name="spice_tls_port_hint">Port TLS</string>
@@ -293,7 +293,7 @@
     <string name="pro_feature_intro">Wygląda na to, że używasz funkcji Pro. Prosimy o wsparcie projektu poprzez zakup wersji Pro, która obsługuje tę funkcję. Sprawdź okno wprowadzające, aby znaleźć linki do odpowiedniej aplikacji.</string>
     <string name="pro_feature_generic">Wygląda na to, że używasz funkcji Pro. Prosimy o wsparcie projektu poprzez zakup wersji Pro, która obsługuje tę funkcję. Link do wersji Pro jest dostępny w oknie startowym.</string>
     <string name="pro_feature_rdp">Wygląda na to, że próbujesz otworzyć plik .rdp, co jest funkcją Pro. Prosimy o wsparcie projektu poprzez zakup aRDP Pro, które obsługuje pliki .rdp. Link do aRDP Pro jest dostępny w oknie startowym.</string>
-    <string name="pro_feature_spice">Wygląda na to, że próbujesz otworzyć plik .vv. Jeśli chcesz zapisywać połączenia z Proxmox lub oVirt bezpośrednio w aplikacji i otwierać pliki .vv, rozważ zakup Opaque. Jeśli potrzebujesz tylko obsługi plików .vv, możesz kupić aSPICE Pro. Linki do obu aplikacji znajdziesz w oknie startowym.</string>
+    <string name="pro_feature_spice">Wygląda na to, że próbujesz otworzyć plik .vv. Jeśli chcesz zapisywać połączenia z Proxmox lub oVirt bezpośrednio w aplikacji i otwierać pliki .vv, rozważ zakup Opaque. Jeśli potrzebujesz tylko obsługi plików .vv, możesz kupić SurrealSpice Pro. Linki do obu aplikacji znajdziesz w oknie startowym.</string>
     <string name="info_cert_signatures_identical">\n\nMożesz upewnić się, że informacje są zgodne z certyfikatem serwera, aby zapobiec atakowi typu man-in-the-middle.</string>
     <string name="info_vm_launched_on_stand_by">Znaleziono maszynę wirtualną wyłączoną i uruchomioną. Spróbuj ponownie za kilka minut. Jeśli spróbujesz zbyt wcześnie i wystąpi błąd połączenia, spróbuj ponownie później.</string>
     <string name="connection_delete">Usuwać</string>
@@ -649,10 +649,10 @@ Znane problemy:</string>
     <string name="enter_gateway_credentials">Wprowadź dane uwierzytelniające bramy</string>
     <string name="info_progress_dialog_establishing">Ustanawiam uścisk dłoni.\nProszę czekać…</string>
     <string name="input_method_help">Pomoc dotycząca metody wprowadzania</string>
-    <string name="spice_intro_text">Dziękujemy za wsparcie aSPICE i ogólnie oprogramowania open source! Aby uzyskać pomoc dotyczącą korzystania z aSPICE, zobacz elementy Pomocy w Menu oraz opis aplikacji na rynku.
+    <string name="spice_intro_text">Dziękujemy za wsparcie SurrealSpice i ogólnie oprogramowania open source! Aby uzyskać pomoc dotyczącą korzystania z SurrealSpice, zobacz elementy Pomocy w Menu oraz opis aplikacji na rynku.
 &lt;br&gt;
 &lt;br&gt;
-Aktualna lista funkcji aSPICE obejmuje:
+Aktualna lista funkcji SurrealSpice obejmuje:
 &lt;br&gt;
 - Zwykły SPICE, SPICE tunelowany przez SSH.
 &lt;br&gt;

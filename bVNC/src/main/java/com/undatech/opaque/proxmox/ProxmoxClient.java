@@ -28,6 +28,7 @@ public class ProxmoxClient extends RestClient {
     private String ticket;
     private boolean perUserNeedTfa;
     private String csrfToken;
+    private String apiTokenAuthorization;
     private final String additionalCertificateAuthorities;
 
     /**
@@ -47,6 +48,7 @@ public class ProxmoxClient extends RestClient {
         HashMap<String, PveRealm> result;
         if (getResponseCode() == HttpURLConnection.HTTP_OK) {
             JSONArray array = new JSONObject(getResponse()).getJSONArray("data");
+            clearResponse();
             result = PveRealm.getRealmsFromJsonArray(array);
         } else {
             throw new HttpException(getErrorMessage());
@@ -75,6 +77,7 @@ public class ProxmoxClient extends RestClient {
 
         if (getResponseCode() == HttpURLConnection.HTTP_OK) {
             JSONObject data = new JSONObject(getResponse()).getJSONObject("data");
+            clearResponse();
             setPerUserNeedTfa(getNeedTfaIfAvailable(data));
             ticket = data.getString("ticket");
             csrfToken = data.getString("CSRFPreventionToken");
@@ -83,6 +86,19 @@ public class ProxmoxClient extends RestClient {
         } else {
             throw new HttpException(getErrorMessage());
         }
+    }
+
+    /**
+     * Selects Proxmox API-token authentication. Token IDs use the standard
+     * user@realm!token-name format; the secret is sent only in the Authorization header.
+     */
+    public void useApiToken(String tokenId, String secret) throws LoginException {
+        String normalizedTokenId = tokenId == null ? "" : tokenId.trim();
+        String normalizedSecret = secret == null ? "" : secret.trim();
+        if (!normalizedTokenId.matches("^[^@\\s]+@[^@\\s]+![^!\\s]+$") || normalizedSecret.isEmpty()) {
+            throw new LoginException("API token must use user@realm!token-name format and include a secret.");
+        }
+        apiTokenAuthorization = normalizedTokenId + "=" + normalizedSecret;
     }
 
     private void addRegularAuthParams(String user, String password, String realm) {
@@ -123,10 +139,13 @@ public class ProxmoxClient extends RestClient {
 
         resetState(baseUrl + resource);
 
-        addHeader("Cookie", "PVEAuthCookie=" + ticket);
-
-        if (!method.equals(RestClient.RequestMethod.GET)) {
-            addHeader("CSRFPreventionToken", csrfToken);
+        if (apiTokenAuthorization != null) {
+            addHeader("Authorization", "PVEAPIToken=" + apiTokenAuthorization);
+        } else {
+            addHeader("Cookie", "PVEAuthCookie=" + ticket);
+            if (!method.equals(RestClient.RequestMethod.GET)) {
+                addHeader("CSRFPreventionToken", csrfToken);
+            }
         }
 
         if (requestData != null)
@@ -137,7 +156,9 @@ public class ProxmoxClient extends RestClient {
         execute(method);
 
         if (isSuccessfulCode(getResponseCode())) {
-            return new JSONObject(getResponse());
+            JSONObject result = new JSONObject(getResponse());
+            clearResponse();
+            return result;
         } else if (getResponseCode() == HttpURLConnection.HTTP_UNAUTHORIZED) {
             throw new LoginException(getErrorMessage());
         } else {

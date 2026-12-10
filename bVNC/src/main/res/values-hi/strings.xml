@@ -5,7 +5,7 @@
     <string name="pref_keyboard_type_label_TYPE_NULL">डिफ़ॉल्ट (TYPE_NULL)</string>
     <string name="ad_donate_text2">प्रो संस्करण आपको इस संवाद को अक्षम करने की अनुमति देता है और आपको अतिरिक्त सुविधाओं तक पहुंच प्रदान करता है।</string>
     <string name="snap_one_to_one">1:1 ज़ूम पर स्नैप किया गया</string>
-    <string name="spice_intro_title">aSPICE: सहज, सुरक्षित SPICE क्लाइंट</string>
+    <string name="spice_intro_title">SurrealSpice: सहज, सुरक्षित SPICE क्लाइंट</string>
     <string name="auto_x_title">ऑटोएक्स कॉन्फ़िगर करें</string>
     <string name="error_ovirt_auth_failure">प्रमाणीकरण विफलता।कृपया दिए गए उपयोगकर्ता और पासवर्ड की जांच करें।</string>
     <string name="ad_donate_text1">प्रो संस्करण खरीदकर एक छोटे से दान के साथ परियोजना का समर्थन करने के लिए यहां टैप करें।</string>
@@ -467,7 +467,7 @@
     <string name="no_application_to_handle_vpn">यह कनेक्शन किसी बाहरी ऐप के माध्यम से वीपीएन लॉन्च करने के लिए सेट है।इसे लॉन्च करने के लिए आपको मॉर्फियसली जैसा ऐप इंस्टॉल करना होगा।</string>
     <string name="port_caption_ssh">एसएसएच पोर्ट</string>
     <string name="arrow_down">नीचे वाला तीर</string>
-    <string name="pro_feature_spice">ऐसा लगता है जैसे आपने एक .vv फ़ाइल खोलने का प्रयास किया है।यदि आप सीधे ऐप के अंदर Proxmox या oVirt से कनेक्शन सहेजना चाहते हैं और .vv फ़ाइलें भी खोलना चाहते हैं, तो Opaque खरीदने पर विचार करें।यदि आपको केवल .vv फ़ाइल समर्थन की आवश्यकता है, तो आप aSPICE प्रो प्राप्त कर सकते हैं।प्रारंभ संवाद में दोनों ऐप्स के लिंक ढूंढें।</string>
+    <string name="pro_feature_spice">ऐसा लगता है जैसे आपने एक .vv फ़ाइल खोलने का प्रयास किया है।यदि आप सीधे ऐप के अंदर Proxmox या oVirt से कनेक्शन सहेजना चाहते हैं और .vv फ़ाइलें भी खोलना चाहते हैं, तो Opaque खरीदने पर विचार करें।यदि आपको केवल .vv फ़ाइल समर्थन की आवश्यकता है, तो आप SurrealSpice प्रो प्राप्त कर सकते हैं।प्रारंभ संवाद में दोनों ऐप्स के लिंक ढूंढें।</string>
     <string name="error_vnc_unable_to_connect">VNC सर्वर से कनेक्शन निम्नलिखित कारण से विफल रहा:</string>
     <string name="rdp_password_hint">आरडीपी पासवर्ड</string>
     <string name="custom_ca_paste">सीए को यहां चिपकाएं (यदि आयात नहीं कर रहे हैं)।</string>
@@ -480,7 +480,7 @@
     <string name="single_right">राइट-ड्रैग मोड - खींचने/चयन करने के लिए स्वाइप करें, रोकने के लिए उंगली उठाएं</string>
     <string name="error_ssh_pwd_auth_fail">SSH सर्वर को पासवर्ड से प्रमाणित करने में विफल।कृपया अपना एसएसएच उपयोगकर्ता नाम और एसएसएच पासवर्ड जांचें।</string>
     <string name="select_vm_title">वर्चुअल मशीन का चयन करें</string>
-    <string name="ad_donate_text_spice">Proxmox और oVirt कनेक्शन के लिए, कृपया Opaque या aSPICE Pro खरीदकर परियोजना के लिए दान करें।एएसपीआईसीई का निःशुल्क संस्करण केवल केवीएम वर्चुअल मशीनों से सीधे कनेक्शन का समर्थन करता है।ओपेक और एएसपीआईसीई प्रो के साथ-साथ हमारे अन्य ऐप्स के लिंक के लिए नीचे देखें।</string>
+    <string name="ad_donate_text_spice">Proxmox और oVirt कनेक्शन के लिए, कृपया Opaque या SurrealSpice Pro खरीदकर परियोजना के लिए दान करें।एएसपीआईसीई का निःशुल्क संस्करण केवल केवीएम वर्चुअल मशीनों से सीधे कनेक्शन का समर्थन करता है।ओपेक और एएसपीआईसीई प्रो के साथ-साथ हमारे अन्य ऐप्स के लिंक के लिए नीचे देखें।</string>
     <string name="enter_password">कृपया पासवर्ड दर्ज करें</string>
     <string name="main_screen_help_text">जब एप्लिकेशन लॉन्च किया जाता है तो यह सहेजे गए कनेक्शन के साथ एक स्क्रीन प्रदर्शित करता है।
 

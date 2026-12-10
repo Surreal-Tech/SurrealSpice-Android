@@ -5,7 +5,7 @@
     <string name="pref_keyboard_type_label_TYPE_NULL">ಡೀಫಾಲ್ಟ್ (TYPE_NULL)</string>
     <string name="ad_donate_text2">ಪ್ರೊ ಆವೃತ್ತಿಯು ಈ ಸಂವಾದವನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲು ನಿಮಗೆ ಅನುಮತಿಸುತ್ತದೆ ಮತ್ತು ಹೆಚ್ಚುವರಿ ವೈಶಿಷ್ಟ್ಯಗಳಿಗೆ ಪ್ರವೇಶವನ್ನು ನೀಡುತ್ತದೆ.</string>
     <string name="snap_one_to_one">1:1 ಜೂಮ್‌ಗೆ ಸ್ನ್ಯಾಪ್ ಮಾಡಲಾಗಿದೆ</string>
-    <string name="spice_intro_title">aSPICE: ಅರ್ಥಗರ್ಭಿತ, ಸುರಕ್ಷಿತ SPICE ಕ್ಲೈಂಟ್</string>
+    <string name="spice_intro_title">SurrealSpice: ಅರ್ಥಗರ್ಭಿತ, ಸುರಕ್ಷಿತ SPICE ಕ್ಲೈಂಟ್</string>
     <string name="auto_x_title">ಆಟೋಎಕ್ಸ್ ಅನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ</string>
     <string name="error_ovirt_auth_failure">ದೃಢೀಕರಣ ವೈಫಲ್ಯ.ದಯವಿಟ್ಟು ಒದಗಿಸಿದ ಬಳಕೆದಾರ ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
     <string name="ad_donate_text1">ಪ್ರೊ ಆವೃತ್ತಿಯನ್ನು ಖರೀದಿಸುವ ಮೂಲಕ ಸಣ್ಣ ಕೊಡುಗೆಯೊಂದಿಗೆ ಯೋಜನೆಯನ್ನು ಬೆಂಬಲಿಸಲು ಇಲ್ಲಿ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
@@ -468,7 +468,7 @@
     <string name="no_application_to_handle_vpn">ಬಾಹ್ಯ ಅಪ್ಲಿಕೇಶನ್ ಮೂಲಕ VPN ಅನ್ನು ಪ್ರಾರಂಭಿಸಲು ಈ ಸಂಪರ್ಕವನ್ನು ಹೊಂದಿಸಲಾಗಿದೆ.ಅದನ್ನು ಪ್ರಾರಂಭಿಸಲು ನೀವು Morpheusly ನಂತಹ ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಸ್ಥಾಪಿಸಬೇಕು.</string>
     <string name="port_caption_ssh">SSH ಪೋರ್ಟ್</string>
     <string name="arrow_down">ಕೆಳಗೆ ಬಾಣ</string>
-    <string name="pro_feature_spice">ನೀವು .vv ಫೈಲ್ ಅನ್ನು ತೆರೆಯಲು ಪ್ರಯತ್ನಿಸಿರುವಂತೆ ತೋರುತ್ತಿದೆ.ನೀವು ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲಿಯೇ Proxmox ಅಥವಾ oVirt ಗೆ ಸಂಪರ್ಕಗಳನ್ನು ಉಳಿಸಲು ಬಯಸಿದರೆ ಮತ್ತು .vv ಫೈಲ್‌ಗಳನ್ನು ತೆರೆಯಲು ಬಯಸಿದರೆ, ಅಪಾರದರ್ಶಕವನ್ನು ಖರೀದಿಸುವುದನ್ನು ಪರಿಗಣಿಸಿ.ನಿಮಗೆ .vv ಫೈಲ್ ಬೆಂಬಲ ಮಾತ್ರ ಅಗತ್ಯವಿದ್ದರೆ, ನೀವು aSPICE Pro ಅನ್ನು ಪಡೆಯಬಹುದು.ಪ್ರಾರಂಭ ಸಂವಾದದಲ್ಲಿ ಎರಡೂ ಅಪ್ಲಿಕೇಶನ್‌ಗಳಿಗೆ ಲಿಂಕ್‌ಗಳನ್ನು ಹುಡುಕಿ.</string>
+    <string name="pro_feature_spice">ನೀವು .vv ಫೈಲ್ ಅನ್ನು ತೆರೆಯಲು ಪ್ರಯತ್ನಿಸಿರುವಂತೆ ತೋರುತ್ತಿದೆ.ನೀವು ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲಿಯೇ Proxmox ಅಥವಾ oVirt ಗೆ ಸಂಪರ್ಕಗಳನ್ನು ಉಳಿಸಲು ಬಯಸಿದರೆ ಮತ್ತು .vv ಫೈಲ್‌ಗಳನ್ನು ತೆರೆಯಲು ಬಯಸಿದರೆ, ಅಪಾರದರ್ಶಕವನ್ನು ಖರೀದಿಸುವುದನ್ನು ಪರಿಗಣಿಸಿ.ನಿಮಗೆ .vv ಫೈಲ್ ಬೆಂಬಲ ಮಾತ್ರ ಅಗತ್ಯವಿದ್ದರೆ, ನೀವು SurrealSpice Pro ಅನ್ನು ಪಡೆಯಬಹುದು.ಪ್ರಾರಂಭ ಸಂವಾದದಲ್ಲಿ ಎರಡೂ ಅಪ್ಲಿಕೇಶನ್‌ಗಳಿಗೆ ಲಿಂಕ್‌ಗಳನ್ನು ಹುಡುಕಿ.</string>
     <string name="error_vnc_unable_to_connect">VNC ಸರ್ವರ್‌ಗೆ ಸಂಪರ್ಕವು ಕಾರಣದೊಂದಿಗೆ ವಿಫಲವಾಗಿದೆ:</string>
     <string name="rdp_password_hint">RDP ಪಾಸ್ವರ್ಡ್</string>
     <string name="custom_ca_paste">CA ಅನ್ನು ಇಲ್ಲಿ ಅಂಟಿಸಿ (ಆಮದು ಮಾಡಿಕೊಳ್ಳದಿದ್ದರೆ).</string>
@@ -480,7 +480,7 @@
     <string name="single_right">ಬಲ-ಡ್ರ್ಯಾಗ್ ಮೋಡ್ - ಎಳೆಯಲು/ಆಯ್ಕೆ ಮಾಡಲು ಸ್ವೈಪ್ ಮಾಡಿ, ನಿಲ್ಲಿಸಲು ಬೆರಳನ್ನು ಮೇಲಕ್ಕೆತ್ತಿ</string>
     <string name="error_ssh_pwd_auth_fail">ಪಾಸ್‌ವರ್ಡ್‌ನೊಂದಿಗೆ SSH ಸರ್ವರ್‌ಗೆ ಪ್ರಮಾಣೀಕರಿಸಲು ವಿಫಲವಾಗಿದೆ.ದಯವಿಟ್ಟು ನಿಮ್ಮ SSH ಬಳಕೆದಾರಹೆಸರು ಮತ್ತು SSH ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
     <string name="select_vm_title">ವರ್ಚುವಲ್ ಯಂತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
-    <string name="ad_donate_text_spice">Proxmox ಮತ್ತು oVirt ಸಂಪರ್ಕಗಳಿಗಾಗಿ, ದಯವಿಟ್ಟು ಅಪಾರದರ್ಶಕ ಅಥವಾ aSPICE Pro ಅನ್ನು ಖರೀದಿಸುವ ಮೂಲಕ ಯೋಜನೆಗೆ ದೇಣಿಗೆ ನೀಡಿ.aSPICE ನ ಉಚಿತ ಆವೃತ್ತಿಯು KVM ವರ್ಚುವಲ್ ಯಂತ್ರಗಳಿಗೆ ನೇರ ಸಂಪರ್ಕಗಳನ್ನು ಮಾತ್ರ ಬೆಂಬಲಿಸುತ್ತದೆ.ಅಪಾರದರ್ಶಕ ಮತ್ತು aSPICE Pro, ಹಾಗೆಯೇ ನಮ್ಮ ಇತರ ಅಪ್ಲಿಕೇಶನ್‌ಗಳಿಗೆ ಲಿಂಕ್‌ಗಳಿಗಾಗಿ ಕೆಳಗೆ ನೋಡಿ.</string>
+    <string name="ad_donate_text_spice">Proxmox ಮತ್ತು oVirt ಸಂಪರ್ಕಗಳಿಗಾಗಿ, ದಯವಿಟ್ಟು ಅಪಾರದರ್ಶಕ ಅಥವಾ SurrealSpice Pro ಅನ್ನು ಖರೀದಿಸುವ ಮೂಲಕ ಯೋಜನೆಗೆ ದೇಣಿಗೆ ನೀಡಿ.SurrealSpice ನ ಉಚಿತ ಆವೃತ್ತಿಯು KVM ವರ್ಚುವಲ್ ಯಂತ್ರಗಳಿಗೆ ನೇರ ಸಂಪರ್ಕಗಳನ್ನು ಮಾತ್ರ ಬೆಂಬಲಿಸುತ್ತದೆ.ಅಪಾರದರ್ಶಕ ಮತ್ತು SurrealSpice Pro, ಹಾಗೆಯೇ ನಮ್ಮ ಇತರ ಅಪ್ಲಿಕೇಶನ್‌ಗಳಿಗೆ ಲಿಂಕ್‌ಗಳಿಗಾಗಿ ಕೆಳಗೆ ನೋಡಿ.</string>
     <string name="enter_password">ದಯವಿಟ್ಟು ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ</string>
     <string name="main_screen_help_text">ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಪ್ರಾರಂಭಿಸಿದಾಗ ಅದು ಉಳಿಸಿದ ಸಂಪರ್ಕಗಳೊಂದಿಗೆ ಪರದೆಯನ್ನು ಪ್ರದರ್ಶಿಸುತ್ತದೆ.
 
@@ -568,10 +568,10 @@
     <string name="vnc_connection_settings">VNC ಸಂಪರ್ಕ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="master_password_enable">🔒 ಮಾಸ್ಟರ್ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
     <string name="new_list_button">ಹೊಸ ಪಟ್ಟಿ</string>
-    <string name="spice_intro_text">ಸಾಮಾನ್ಯವಾಗಿ aSPICE ಮತ್ತು ಓಪನ್ ಸೋರ್ಸ್ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ಬೆಂಬಲಿಸಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು!aSPICE ಬಳಸುವಲ್ಲಿ ಸಹಾಯಕ್ಕಾಗಿ, ಮೆನುವಿನಲ್ಲಿರುವ ಸಹಾಯ ಐಟಂಗಳನ್ನು ಮತ್ತು ಮಾರುಕಟ್ಟೆಯಲ್ಲಿನ ಅಪ್ಲಿಕೇಶನ್‌ನ ವಿವರಣೆಯನ್ನು ನೋಡಿ.
+    <string name="spice_intro_text">ಸಾಮಾನ್ಯವಾಗಿ SurrealSpice ಮತ್ತು ಓಪನ್ ಸೋರ್ಸ್ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ಬೆಂಬಲಿಸಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು!SurrealSpice ಬಳಸುವಲ್ಲಿ ಸಹಾಯಕ್ಕಾಗಿ, ಮೆನುವಿನಲ್ಲಿರುವ ಸಹಾಯ ಐಟಂಗಳನ್ನು ಮತ್ತು ಮಾರುಕಟ್ಟೆಯಲ್ಲಿನ ಅಪ್ಲಿಕೇಶನ್‌ನ ವಿವರಣೆಯನ್ನು ನೋಡಿ.
 &lt;br&gt;
 &lt;br&gt;
-aSPICE ವೈಶಿಷ್ಟ್ಯಗಳ ಪ್ರಸ್ತುತ ಪಟ್ಟಿಯು ಒಳಗೊಂಡಿದೆ:
+SurrealSpice ವೈಶಿಷ್ಟ್ಯಗಳ ಪ್ರಸ್ತುತ ಪಟ್ಟಿಯು ಒಳಗೊಂಡಿದೆ:
 &lt;br&gt;
 - SSH ಮೇಲೆ ಸರಳವಾದ SPICE, SPICE ಸುರಂಗ.
 &lt;br&gt;

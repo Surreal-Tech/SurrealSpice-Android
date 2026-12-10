@@ -37,9 +37,7 @@ private const val RATE_OR_SHARE_FRAGMENT_CONFIG_ELEMENT = "rateOrShareFragment"
 
 class RateOrShareFragment : DialogFragment() {
     private var layout: TableLayout? = null
-    private var donationButton: Button? = null
     private var emailButton: Button? = null
-    private var rateButton: Button? = null
     private var previousVersionsButton: Button? = null
     private var versionAndCode: TextView? = null
 
@@ -57,17 +55,11 @@ class RateOrShareFragment : DialogFragment() {
         setTitle()
         val v = inflater.inflate(R.layout.rateorshare, container, false)
         layout = v.findViewById<View>(R.id.layout) as TableLayout
-        donationButton = v.findViewById(R.id.buttonDonate)
         emailButton = v.findViewById(R.id.emailButton)
-        rateButton = v.findViewById(R.id.buttonRateApp)
         if (!Utils.supportEnabled(context)) {
             emailButton?.visibility = GONE
-            rateButton?.visibility = GONE
         }
         previousVersionsButton = v.findViewById(R.id.buttonPreviousVersions)
-        if (!Utils.isFree(activity)) {
-            donationButton?.visibility = GONE
-        }
         if (Utils.isOpaque(activity)) {
             previousVersionsButton?.visibility = GONE
         }

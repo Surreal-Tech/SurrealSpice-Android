@@ -5,7 +5,7 @@
     <string name="pref_keyboard_type_label_TYPE_NULL">Mặc định (TYPE_NULL)</string>
     <string name="ad_donate_text2">Phiên bản Pro cho phép bạn tắt hộp thoại này và cấp cho bạn quyền truy cập vào các tính năng bổ sung.</string>
     <string name="snap_one_to_one">Đã chụp ở chế độ thu phóng 1:1</string>
-    <string name="spice_intro_title">aSPICE: Ứng dụng khách SPICE trực quan, an toàn</string>
+    <string name="spice_intro_title">SurrealSpice: Ứng dụng khách SPICE trực quan, an toàn</string>
     <string name="auto_x_title">Định cấu hình AutoX</string>
     <string name="error_ovirt_auth_failure">Xác thực thất bại. Vui lòng kiểm tra người dùng và mật khẩu được cung cấp.</string>
     <string name="ad_donate_text1">Nhấn vào đây để hỗ trợ dự án bằng một khoản quyên góp nhỏ bằng cách mua phiên bản Pro.</string>
@@ -467,7 +467,7 @@ Các vấn đề đã biết:</string>
     <string name="no_application_to_handle_vpn">Kết nối này được thiết lập để khởi chạy VPN thông qua một ứng dụng bên ngoài. Bạn cần cài đặt một ứng dụng như Morpheusly để khởi chạy nó.</string>
     <string name="port_caption_ssh">Cổng SSH</string>
     <string name="arrow_down">Mũi tên xuống</string>
-    <string name="pro_feature_spice">Có vẻ như bạn đã cố mở tệp .vv. Nếu bạn muốn lưu kết nối tới Proxmox hoặc oVirt ngay trong ứng dụng và cũng muốn mở tệp .vv, hãy cân nhắc mua Opaque. Nếu bạn chỉ cần hỗ trợ tệp .vv, bạn có thể tải aSPICE Pro. Tìm liên kết đến cả hai ứng dụng trong hộp thoại bắt đầu.</string>
+    <string name="pro_feature_spice">Có vẻ như bạn đã cố mở tệp .vv. Nếu bạn muốn lưu kết nối tới Proxmox hoặc oVirt ngay trong ứng dụng và cũng muốn mở tệp .vv, hãy cân nhắc mua Opaque. Nếu bạn chỉ cần hỗ trợ tệp .vv, bạn có thể tải SurrealSpice Pro. Tìm liên kết đến cả hai ứng dụng trong hộp thoại bắt đầu.</string>
     <string name="error_vnc_unable_to_connect">Kết nối với máy chủ VNC không thành công với lý do:</string>
     <string name="rdp_password_hint">Mật khẩu RDP</string>
     <string name="custom_ca_paste">Dán (nếu không nhập) CA vào đây</string>
@@ -480,7 +480,7 @@ Các vấn đề đã biết:</string>
     <string name="single_right">Chế độ kéo phải - vuốt để kéo/chọn, nhấc ngón tay để dừng</string>
     <string name="error_ssh_pwd_auth_fail">Không thể xác thực máy chủ SSH bằng mật khẩu. Vui lòng kiểm tra tên người dùng SSH và mật khẩu SSH của bạn.</string>
     <string name="select_vm_title">Chọn máy ảo</string>
-    <string name="ad_donate_text_spice">Đối với kết nối Proxmox và oVirt, vui lòng quyên góp cho dự án bằng cách mua Opaque hoặc aSPICE Pro. Phiên bản miễn phí của aSPICE chỉ hỗ trợ kết nối trực tiếp tới máy ảo KVM. Xem bên dưới để biết các liên kết đến Opaque và aSPICE Pro cũng như các ứng dụng khác của chúng tôi.</string>
+    <string name="ad_donate_text_spice">Đối với kết nối Proxmox và oVirt, vui lòng quyên góp cho dự án bằng cách mua Opaque hoặc SurrealSpice Pro. Phiên bản miễn phí của SurrealSpice chỉ hỗ trợ kết nối trực tiếp tới máy ảo KVM. Xem bên dưới để biết các liên kết đến Opaque và SurrealSpice Pro cũng như các ứng dụng khác của chúng tôi.</string>
     <string name="enter_password">Vui lòng nhập mật khẩu</string>
     <string name="main_screen_help_text">Khi ứng dụng được khởi chạy, nó sẽ hiển thị một màn hình với các kết nối đã lưu trên đó.
 
@@ -568,10 +568,10 @@ Cuối cùng, bạn có thể sử dụng trường Tìm kiếm kết nối đ�
     <string name="vnc_connection_settings">Cài đặt kết nối VNC</string>
     <string name="master_password_enable">🔒 Kích hoạt mật khẩu chính</string>
     <string name="new_list_button">Danh sách mới</string>
-    <string name="spice_intro_text">Cảm ơn bạn đã ủng hộ aSPICE và phần mềm nguồn mở nói chung!Để được trợ giúp về cách sử dụng aSPICE, hãy xem các mục Trợ giúp trong Menu và mô tả về ứng dụng trên thị trường.
+    <string name="spice_intro_text">Cảm ơn bạn đã ủng hộ SurrealSpice và phần mềm nguồn mở nói chung!Để được trợ giúp về cách sử dụng SurrealSpice, hãy xem các mục Trợ giúp trong Menu và mô tả về ứng dụng trên thị trường.
 &lt;br&gt;
 &lt;br&gt;
-Danh sách các tính năng aSPICE hiện tại bao gồm:
+Danh sách các tính năng SurrealSpice hiện tại bao gồm:
 &lt;br&gt;
 - SPICE đơn giản, SPICE được tạo đường hầm qua SSH.
 &lt;br&gt;

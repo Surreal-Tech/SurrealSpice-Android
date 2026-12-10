@@ -220,7 +220,7 @@ public class IntroTextDialog extends Dialog {
         sb.append(", ");
         sb.append("<a href=\"market://details?id=com.iiordanov.aRDP\">RDP</a>");
         sb.append(", ");
-        sb.append("<a href=\"market://details?id=com.iiordanov.aSPICE\">SPICE</a>");
+        sb.append("<a href=\"market://details?id=com.surrealtech.surrealspice\">SPICE</a>");
         sb.append(", ");
         sb.append("<a href=\"market://details?id=com.undatech.opaque\">oVirt/RHEV/Proxmox</a>");
         sb.append("<br>");

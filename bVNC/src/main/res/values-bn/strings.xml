@@ -5,7 +5,7 @@
     <string name="pref_keyboard_type_label_TYPE_NULL">ডিফল্ট (TYPE_NULL)</string>
     <string name="ad_donate_text2">প্রো সংস্করণ আপনাকে এই ডায়ালগটি অক্ষম করতে দেয় এবং আপনাকে অতিরিক্ত বৈশিষ্ট্যগুলিতে অ্যাক্সেস দেয়।</string>
     <string name="snap_one_to_one">1:1 জুমে স্ন্যাপ করা হয়েছে</string>
-    <string name="spice_intro_title">aSPICE: স্বজ্ঞাত, নিরাপদ SPICE ক্লায়েন্ট</string>
+    <string name="spice_intro_title">SurrealSpice: স্বজ্ঞাত, নিরাপদ SPICE ক্লায়েন্ট</string>
     <string name="auto_x_title">AutoX কনফিগার করুন</string>
     <string name="error_ovirt_auth_failure">প্রমাণীকরণ ব্যর্থতা।প্রদত্ত ব্যবহারকারী এবং পাসওয়ার্ড চেক করুন.</string>
     <string name="ad_donate_text1">প্রো সংস্করণ কিনে একটি ছোট অনুদান দিয়ে প্রকল্পটিকে সমর্থন করতে এখানে আলতো চাপুন।</string>
@@ -467,7 +467,7 @@ aRDP বৈশিষ্ট্যের বর্তমান তালিকা�
     <string name="no_application_to_handle_vpn">এই সংযোগটি একটি বহিরাগত অ্যাপের মাধ্যমে VPN চালু করতে সেট করা হয়েছে৷এটি চালু করতে আপনাকে Morpheusly এর মতো একটি অ্যাপ ইনস্টল করতে হবে।</string>
     <string name="port_caption_ssh">এসএসএইচ পোর্ট</string>
     <string name="arrow_down">নিচের তীর</string>
-    <string name="pro_feature_spice">মনে হচ্ছে আপনি একটি .vv ফাইল খোলার চেষ্টা করেছেন৷আপনি যদি অ্যাপের মধ্যেই Proxmox বা oVirt-এর সাথে সংযোগগুলি সংরক্ষণ করতে চান এবং .vv ফাইলগুলিও খুলতে চান, তাহলে অস্বচ্ছ কেনার কথা বিবেচনা করুন৷আপনার যদি শুধুমাত্র .vv ফাইল সমর্থনের প্রয়োজন হয়, আপনি aSPICE Pro পেতে পারেন।স্টার্ট ডায়ালগে উভয় অ্যাপের লিঙ্ক খুঁজুন।</string>
+    <string name="pro_feature_spice">মনে হচ্ছে আপনি একটি .vv ফাইল খোলার চেষ্টা করেছেন৷আপনি যদি অ্যাপের মধ্যেই Proxmox বা oVirt-এর সাথে সংযোগগুলি সংরক্ষণ করতে চান এবং .vv ফাইলগুলিও খুলতে চান, তাহলে অস্বচ্ছ কেনার কথা বিবেচনা করুন৷আপনার যদি শুধুমাত্র .vv ফাইল সমর্থনের প্রয়োজন হয়, আপনি SurrealSpice Pro পেতে পারেন।স্টার্ট ডায়ালগে উভয় অ্যাপের লিঙ্ক খুঁজুন।</string>
     <string name="error_vnc_unable_to_connect">ভিএনসি সার্ভারের সাথে সংযোগ কারণ সহ ব্যর্থ হয়েছে:</string>
     <string name="rdp_password_hint">আরডিপি পাসওয়ার্ড</string>
     <string name="custom_ca_paste">এখানে CA আটকান (আমদানি না করলে)</string>
@@ -480,7 +480,7 @@ aRDP বৈশিষ্ট্যের বর্তমান তালিকা�
     <string name="single_right">রাইট-ড্র্যাগ মোড - টেনে/নির্বাচন করতে সোয়াইপ করুন, থামাতে আঙুল তুলুন</string>
     <string name="error_ssh_pwd_auth_fail">পাসওয়ার্ড সহ SSH সার্ভারে প্রমাণীকরণ করতে ব্যর্থ হয়েছে৷অনুগ্রহ করে আপনার SSH ব্যবহারকারীর নাম এবং SSH পাসওয়ার্ড চেক করুন।</string>
     <string name="select_vm_title">ভার্চুয়াল মেশিন নির্বাচন করুন</string>
-    <string name="ad_donate_text_spice">Proxmox এবং oVirt সংযোগের জন্য, অনুগ্রহ করে অপাক বা aSPICE প্রো কিনে প্রকল্পে দান করুন।ASPICE-এর বিনামূল্যের সংস্করণ শুধুমাত্র KVM ভার্চুয়াল মেশিনে সরাসরি সংযোগ সমর্থন করে।Opaque এবং aSPICE Pro, সেইসাথে আমাদের অন্যান্য অ্যাপের লিঙ্কগুলির জন্য নীচে দেখুন।</string>
+    <string name="ad_donate_text_spice">Proxmox এবং oVirt সংযোগের জন্য, অনুগ্রহ করে অপাক বা SurrealSpice প্রো কিনে প্রকল্পে দান করুন।SurrealSpice-এর বিনামূল্যের সংস্করণ শুধুমাত্র KVM ভার্চুয়াল মেশিনে সরাসরি সংযোগ সমর্থন করে।Opaque এবং SurrealSpice Pro, সেইসাথে আমাদের অন্যান্য অ্যাপের লিঙ্কগুলির জন্য নীচে দেখুন।</string>
     <string name="enter_password">পাসওয়ার্ড লিখুন</string>
     <string name="main_screen_help_text">অ্যাপ্লিকেশনটি চালু হলে এটি সংরক্ষিত সংযোগ সহ একটি স্ক্রিন প্রদর্শন করে।
 
@@ -568,10 +568,10 @@ aRDP বৈশিষ্ট্যের বর্তমান তালিকা�
     <string name="vnc_connection_settings">VNC সংযোগ সেটিংস</string>
     <string name="master_password_enable">🔒 মাস্টার পাসওয়ার্ড সক্রিয় করুন</string>
     <string name="new_list_button">নতুন তালিকা</string>
-    <string name="spice_intro_text">সাধারণভাবে asPICE এবং ওপেন সোর্স সফ্টওয়্যার সমর্থন করার জন্য আপনাকে ধন্যবাদ! ASPICE ব্যবহারে সহায়তার জন্য, মেনুতে সহায়তা আইটেম এবং বাজারে অ্যাপের বিবরণ দেখুন।
+    <string name="spice_intro_text">সাধারণভাবে SurrealSpice এবং ওপেন সোর্স সফ্টওয়্যার সমর্থন করার জন্য আপনাকে ধন্যবাদ! SurrealSpice ব্যবহারে সহায়তার জন্য, মেনুতে সহায়তা আইটেম এবং বাজারে অ্যাপের বিবরণ দেখুন।
 &lt;br&gt;
 &lt;br&gt;
-ASPICE বৈশিষ্ট্যগুলির বর্তমান তালিকায় রয়েছে:
+SurrealSpice বৈশিষ্ট্যগুলির বর্তমান তালিকায় রয়েছে:
 &lt;br&gt;
 - প্লেইন স্পাইস, স্পাইস SSH এর উপর টানেল করা হয়েছে।
 &lt;br&gt;

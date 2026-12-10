@@ -86,7 +86,7 @@
     <string name="ad_donate_text3">Daca doriti sa sustineti proiectul in continuare, urmati linkurile de mai jos pentru aplicatii client pentru: </string>
     <string name="ad_donate_text_vnc">Proiectul Open Source are nevoie de sprijinul dvs.! Faceti o donatie cumparand bVNC Pro. Mai jos gasiti linkuri catre bVNC Pro si celelalte aplicatii ale noastre.</string>
     <string name="ad_donate_text_rdp">Proiectul Open Source are nevoie de sprijinul dvs.! Faceti o donatie cumparand aRDP Pro, care suporta redirectionarea sunetului. Mai jos gasiti linkuri catre aRDP Pro si celelalte aplicatii ale noastre.</string>
-    <string name="ad_donate_text_spice">Pentru conexiuni Proxmox si oVirt, va rugam faceti o donatie proiectului cumparand Opaque sau aSPICE Pro. Versiunea gratuita a aSPICE suporta doar conexiuni directe la masinile virtuale KVM. Mai jos gasiti linkuri catre Opaque si aSPICE Pro, precum si celelalte aplicatii ale noastre.</string>
+    <string name="ad_donate_text_spice">Pentru conexiuni Proxmox si oVirt, va rugam faceti o donatie proiectului cumparand Opaque sau SurrealSpice Pro. Versiunea gratuita a SurrealSpice suporta doar conexiuni directe la masinile virtuale KVM. Mai jos gasiti linkuri catre Opaque si SurrealSpice Pro, precum si celelalte aplicatii ale noastre.</string>
 
     <string name="address_caption">Server VNC</string>
     <string name="address_caption_hint">Server VNC</string>
@@ -453,7 +453,7 @@ Daca cautati o imbunatatire rapida a performantei, incercati sa setati Modul de 
     <string name="pro_feature_intro">Se pare ca folositi o functionalitate Pro. Va rugam sustineti proiectul cumparand versiunea Pro care are suport pentru aceasta functionalitate. Va rugam verificati dialogul introductiv pentru linkuri catre aplicatia corecta.</string>
     <string name="pro_feature_generic">Se pare ca folositi o functionalitate Pro. Va rugam sustineti proiectul cumparand versiunea Pro care are suport pentru aceasta functionalitate. Un link catre versiunea Pro este disponibil in dialogul de start.</string>
     <string name="pro_feature_rdp">Se pare ca ati incercat sa deschideti un fisier .rdp care este o functionalitate Pro. Va rugam sustineti proiectul cumparand aRDP Pro, care suporta fisiere .rdp. Un link catre versiunea aRDP Pro este disponibil in dialogul de start.</string>
-    <string name="pro_feature_spice">Se pare ca ati incercat sa deschideti un fisier .vv. Daca doriti sa salvati conexiuni la Proxmox sau oVirt direct in aplicatie si sa deschideti si fisiere .vv, luati in considerare achizitionarea Opaque. Daca aveti nevoie doar de suport pentru fisiere .vv, puteti obtine aSPICE Pro. Gasiti linkuri catre ambele aplicatii in dialogul de start.</string>
+    <string name="pro_feature_spice">Se pare ca ati incercat sa deschideti un fisier .vv. Daca doriti sa salvati conexiuni la Proxmox sau oVirt direct in aplicatie si sa deschideti si fisiere .vv, luati in considerare achizitionarea Opaque. Daca aveti nevoie doar de suport pentru fisiere .vv, puteti obtine SurrealSpice Pro. Gasiti linkuri catre ambele aplicatii in dialogul de start.</string>
 
     <string name="rdp_address_caption_hint">Server RDP</string>
     <string name="rdp_adv_console_mode">Mod Consola</string>
@@ -614,10 +614,10 @@ Cand adaugati sau editati o conexiune, veti vedea o pagina de configurare a cone
     <string name="spice_ca_file_not_found">Fisier negasit. Va rugam introduceti un nume de fisier valid in campul de text (de ex. /sdcard/ca-cert.pem).</string>
     <string name="cert_subject">Subiect Certificat</string>
     <string name="spice_intro_text">
-Multumim ca sustineti aSPICE si software-ul open-source in general! Pentru ajutor cu utilizarea aSPICE, vedeti elementele de Ajutor din Meniu si descrierea aplicatiei din magazin.
+Multumim ca sustineti SurrealSpice si software-ul open-source in general! Pentru ajutor cu utilizarea SurrealSpice, vedeti elementele de Ajutor din Meniu si descrierea aplicatiei din magazin.
 &lt;br&gt;
 &lt;br&gt;
-Lista curenta de functionalitati aSPICE include:
+Lista curenta de functionalitati SurrealSpice include:
 &lt;br&gt;
 - SPICE simplu, SPICE tunelat prin SSH.
 &lt;br&gt;
@@ -667,7 +667,7 @@ Probleme cunoscute:
 - Trimiterea textului nu trimite unele simboluri.
 &lt;br&gt;
 </string>
-    <string name="spice_intro_title">aSPICE: Client SPICE intuitiv si securizat</string>
+    <string name="spice_intro_title">SurrealSpice: Client SPICE intuitiv si securizat</string>
     <string name="spice_connection_screen_help_text" tools:ignore="TypographyOther">"
 Cand adaugati sau editati o conexiune, veti vedea o pagina de configurare a conexiunii. Aici puteti configura o noua conexiune SPICE, sau alege una preexistenta. In partea de sus este un buton care va permite sa salvati conexiunea. Mai jos este locul unde va configurati conexiunea.
 

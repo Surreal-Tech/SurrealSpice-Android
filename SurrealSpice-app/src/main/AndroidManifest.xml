@@ -2,8 +2,13 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:installLocation="auto"
-    android:versionCode="116500"
-    android:versionName="v6.5.0">
+    android:versionCode="122026"
+    android:versionName="v1.0_122026">
+
+    <uses-feature
+        android:name="android.hardware.usb.host"
+        android:required="false" />
+    <uses-sdk android:minSdkVersion="12" />
 
     <uses-permission tools:node="removeAll" />
     <uses-permission android:name="android.permission.INTERNET" />
@@ -25,16 +30,16 @@
     <application
         android:name="com.iiordanov.bVNC.App"
         android:allowBackup="false"
-        android:banner="@mipmap/banner_aspice"
-        android:icon="@mipmap/icon_aspice"
-        android:label="@string/freeaspice_app_name"
+        android:banner="@mipmap/banner_surrealspice"
+        android:icon="@mipmap/icon_surrealspice"
+        android:label="@string/SurrealSpice_app_name"
         android:theme="@style/AppThemeDayNight"
         tools:replace="android:label,android:theme">
         <activity
             android:name="com.undatech.opaque.ConnectionGridActivity"
             android:configChanges="keyboardHidden"
             android:exported="true"
-            android:label="@string/freeaspice_app_name"
+            android:label="@string/SurrealSpice_app_name"
             android:resizeableActivity="true"
             android:theme="@style/AppThemeDayNight"
             >
@@ -47,9 +52,9 @@
             </intent-filter>
         </activity>
         <activity
-            android:name="com.iiordanov.bVNC.aSPICE"
+            android:name="com.iiordanov.bVNC.SurrealSpice"
             android:configChanges="orientation|keyboardHidden"
-            android:label="@string/freeaspice_app_name"
+            android:label="@string/SurrealSpice_app_name"
             android:resizeableActivity="true"
             android:screenOrientation="fullUser"
             android:theme="@style/AppThemeDayNight"
@@ -78,9 +83,8 @@
                 <data android:scheme="intent" />
                 <data android:mimeType="application/vnd.spice" />
             </intent-filter>
-
             <intent-filter
-                android:icon="@mipmap/icon_aspice"
+                android:icon="@mipmap/icon_surrealspice"
                 android:label="@string/opaque_app_name">
                 <action android:name="android.intent.action.VIEW" />
 
@@ -96,7 +100,7 @@
             </intent-filter>
 
             <intent-filter
-                android:icon="@mipmap/icon_aspice"
+                android:icon="@mipmap/icon_surrealspice"
                 android:label="@string/opaque_app_name">
                 <action android:name="android.intent.action.VIEW" />
 
@@ -110,7 +114,7 @@
             </intent-filter>
 
             <intent-filter
-                android:icon="@mipmap/icon_aspice"
+                android:icon="@mipmap/icon_surrealspice"
                 android:label="@string/opaque_app_name">
                 <action android:name="android.intent.action.VIEW" />
 

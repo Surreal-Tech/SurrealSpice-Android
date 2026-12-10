@@ -4,6 +4,7 @@ android {
     compileSdkVersion compileApi
 
     defaultConfig {
+        applicationId 'com.surrealtech.surrealspice'
         targetSdkVersion targetApi
         minSdkVersion project.getProperties().get("SDK_VERSION")
         multiDexEnabled true
@@ -36,7 +37,7 @@ android {
         targetCompatibility JavaVersion.VERSION_21
     }
 
-    namespace 'com.iiordanov.freeaSPICE'
+    namespace 'com.surrealtech.surrealspice'
     lint {
         disable 'Instantiatable'
     }

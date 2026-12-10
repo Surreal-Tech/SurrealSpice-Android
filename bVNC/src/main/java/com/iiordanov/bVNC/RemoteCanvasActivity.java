@@ -370,7 +370,7 @@ public class RemoteCanvasActivity extends AppCompatActivity implements
                 if (Utils.isRdp(this)) {
                     cls = aRDP.class;
                 } else if (Utils.isSpice(this)) {
-                    cls = aSPICE.class;
+                    cls = SurrealSpice.class;
                 }
                 Intent Intent = new Intent(this, cls);
                 startActivity(Intent);

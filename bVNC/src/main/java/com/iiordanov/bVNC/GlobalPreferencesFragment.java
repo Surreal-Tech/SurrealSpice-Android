@@ -2,8 +2,10 @@ package com.iiordanov.bVNC;
 
 import android.os.Bundle;
 
+import androidx.appcompat.app.AppCompatDelegate;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
+import androidx.preference.SwitchPreferenceCompat;
 
 import com.undatech.remoteClientUi.R;
 
@@ -18,6 +20,17 @@ public class GlobalPreferencesFragment extends PreferenceFragmentCompat {
             addPreferencesFromResource(R.xml.global_preferences_rdp);
         } else if (Utils.isSpice(getContext())) {
             addPreferencesFromResource(R.xml.global_preferences_spice);
+        }
+
+        SwitchPreferenceCompat darkModePref = findPreference("darkMode");
+        if (darkModePref != null) {
+            darkModePref.setOnPreferenceChangeListener((preference, newValue) -> {
+                boolean enabled = (Boolean) newValue;
+                AppCompatDelegate.setDefaultNightMode(enabled
+                        ? AppCompatDelegate.MODE_NIGHT_YES
+                        : AppCompatDelegate.MODE_NIGHT_NO);
+                return true;
+            });
         }
     }
 

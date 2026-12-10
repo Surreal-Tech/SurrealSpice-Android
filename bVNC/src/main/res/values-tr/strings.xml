@@ -239,7 +239,7 @@ Hata</string>
     <string name="keep_screen_awake_enable">
 Ekranı Uyanık Tut</string>
     <string name="pro_feature_spice">
-Bir .vv dosyasını açmaya çalıştığınız anlaşılıyor. Bağlantıları doğrudan uygulamanın içinde Proxmox veya oVirt\'e kaydetmek ve aynı zamanda .vv dosyalarını açmak istiyorsanız Opaque satın almayı düşünün. Yalnızca .vv dosya desteğine ihtiyacınız varsa aSPICE Pro\'yu alabilirsiniz. Başlat iletişim kutusunda her iki uygulamanın bağlantılarını bulun.</string>
+Bir .vv dosyasını açmaya çalıştığınız anlaşılıyor. Bağlantıları doğrudan uygulamanın içinde Proxmox veya oVirt\'e kaydetmek ve aynı zamanda .vv dosyalarını açmak istiyorsanız Opaque satın almayı düşünün. Yalnızca .vv dosya desteğine ihtiyacınız varsa SurrealSpice Pro\'yu alabilirsiniz. Başlat iletişim kutusunda her iki uygulamanın bağlantılarını bulun.</string>
     <string name="spice_ca_file_error_reading">
 CA dosyası okunurken hata oluştu. Lütfen okunabilir olduğundan emin olun.</string>
     <string name="intro_dont_show">
@@ -545,10 +545,10 @@ Sertifikayla eşleşmesi için ortak adı zorunlu kıl (önerilir)</string>
     <string name="close">
 Kapalı</string>
     <string name="spice_intro_text">
-aSPICE\'ı ve genel olarak açık kaynaklı yazılımı desteklediğiniz için teşekkür ederiz!aSPICE kullanımıyla ilgili yardım için Menüdeki Yardım öğelerine ve uygulamanın pazardaki açıklamasına bakın.
+SurrealSpice\'ı ve genel olarak açık kaynaklı yazılımı desteklediğiniz için teşekkür ederiz!SurrealSpice kullanımıyla ilgili yardım için Menüdeki Yardım öğelerine ve uygulamanın pazardaki açıklamasına bakın.
 &lt;br&gt;
 &lt;br&gt;
-aSPICE özelliklerinin mevcut listesi şunları içerir:
+SurrealSpice özelliklerinin mevcut listesi şunları içerir:
 &lt;br&gt;
 - Düz SPICE, SSH üzerinden tünellenen SPICE.
 &lt;br&gt;
@@ -867,7 +867,7 @@ Kimlik doğrulama hatası. Lütfen sağlanan kullanıcıyı ve şifreyi kontrol 
     <string name="auto_x_descript_session">
 Uzak Oturum Türü</string>
     <string name="ad_donate_text_spice">
-Proxmox ve oVirt bağlantıları için lütfen Opaque veya aSPICE Pro satın alarak projeye bağış yapın.aSPICE\'ın Ücretsiz sürümü yalnızca KVM sanal makinelerine doğrudan bağlantıları destekler. Opaque ve aSPICE Pro\'nun yanı sıra diğer uygulamalarımıza bağlantılar için aşağıya bakın.</string>
+Proxmox ve oVirt bağlantıları için lütfen Opaque veya SurrealSpice Pro satın alarak projeye bağış yapın.SurrealSpice\'ın Ücretsiz sürümü yalnızca KVM sanal makinelerine doğrudan bağlantıları destekler. Opaque ve SurrealSpice Pro\'nun yanı sıra diğer uygulamalarımıza bağlantılar için aşağıya bakın.</string>
     <string name="control_check">
 Ctrl</string>
     <string name="connection_caption">
@@ -1128,7 +1128,7 @@ Kılavuz/Wiki</string>
     <string name="address_caption">
 VNC Sunucusu</string>
     <string name="spice_intro_title">
-aSPICE: Sezgisel, güvenli SPICE istemcisi</string>
+SurrealSpice: Sezgisel, güvenli SPICE istemcisi</string>
     <string name="ca_file_not_found">
 Dosya bulunamadı. Lütfen metin alanına geçerli bir dosya adı girin (ör. /sdcard/ca.crt).</string>
     <string name="info_cert_signatures_identical">

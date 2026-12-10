@@ -11,7 +11,7 @@
       <entry key="aRDP-app">
         <State />
       </entry>
-      <entry key="aSPICE-app">
+      <entry key="SurrealSpice-app">
         <State />
       </entry>
       <entry key="bVNC-app">
@@ -20,7 +20,7 @@
       <entry key="freeaRDP-app">
         <State />
       </entry>
-      <entry key="freeaSPICE-app">
+      <entry key="freeSurrealSpice-app">
         <State />
       </entry>
       <entry key="freebVNC-app">

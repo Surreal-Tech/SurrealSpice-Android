@@ -83,7 +83,7 @@
     <string name="ad_donate_text3">જો તમે પ્રોજેક્ટ વધુ સમર્થ કરવા ઇચ્છો, તો ક્લાયન્ટ ઍપ્સ માટેની લિંક્સ અહીં જુઓ: </string>
     <string name="ad_donate_text_vnc">ઑપન સોર્સ પ્રોજેક્ટ ને તમારા સમર્થ ની જરૂર છે! bVNC Pro ખરીદીને દાન કરો. bVNC Pro અને અન્ય ઍપ્સ ની લિંક્સ નીચે જુઓ.</string>
     <string name="ad_donate_text_rdp">ઑપન સોર્સ પ્રોજેક્ટ ને તમારા સમર્થ ની જરૂર છે! aRDP Pro ખરીદીને દાન કરો, જે સાઉન્ડ રીડાયરેક્શન સમર્થ છે. aRDP Pro અને અન્ય ઍપ્સ ની લિંક્સ નીચે જુઓ.</string>
-    <string name="ad_donate_text_spice">Proxmox અને oVirt કનેક્શન માટે, Opaque અથવા aSPICE Pro ખરીદીને પ્રોજેક્ટ ને દાન કરો. aSPICE ની ફ્રી આવૃત્તિ ફક્ત KVM વર્ચ્યુઅલ મશીનો સાથે સીધા કનેક્શન સમર્થ છે. Opaque અને aSPICE Pro ની લિંક્સ, તેમ જ અન્ય ઍપ્સ, નીચે જુઓ.</string>
+    <string name="ad_donate_text_spice">Proxmox અને oVirt કનેક્શન માટે, Opaque અથવા SurrealSpice Pro ખરીદીને પ્રોજેક્ટ ને દાન કરો. SurrealSpice ની ફ્રી આવૃત્તિ ફક્ત KVM વર્ચ્યુઅલ મશીનો સાથે સીધા કનેક્શન સમર્થ છે. Opaque અને SurrealSpice Pro ની લિંક્સ, તેમ જ અન્ય ઍપ્સ, નીચે જુઓ.</string>
     <string name="address_caption">VNC સર્વર</string>
     <string name="address_caption_hint">VNC સર્વર</string>
     <string name="address_caption_hint_tunneled">VNC સર્વર</string>
@@ -432,7 +432,7 @@ bVNC ની સુવિધાઓ ની વર્તમાન સૂચિ:
     <string name="pro_feature_intro">Pro feature ઉપયોગ. Pro version ખરીદી project support. Intro dialog ઉપર correct app link.</string>
     <string name="pro_feature_generic">Pro feature ઉપયોગ. Pro version ખરીદી project support. Start dialog ઉપર Pro link.</string>
     <string name="pro_feature_rdp">.rdp file ખોલવા try. Pro feature. aRDP Pro ખરીદી project support, .rdp files સમર્થ. Start dialog ઉપર aRDP Pro link.</string>
-    <string name="pro_feature_spice">.vv file ખોલવા try. Proxmox/oVirt connections save અને .vv files, Opaque. ફક્ત .vv file, aSPICE Pro. Start dialog ઉપર links.</string>
+    <string name="pro_feature_spice">.vv file ખોલવા try. Proxmox/oVirt connections save અને .vv files, Opaque. ફક્ત .vv file, SurrealSpice Pro. Start dialog ઉપર links.</string>
     <string name="rdp_address_caption_hint">RDP Server</string>
     <string name="rdp_adv_console_mode">Console Mode</string>
     <string name="rdp_adv_desktop_background">Desktop background બતાવો</string>
@@ -617,10 +617,10 @@ connection ઉમેરો/edit ઉપર, connection configuration page. નવ
         <item>@string/connection_type_spice_over_ssh</item>
     </string-array>
     <string name="spice_intro_text">
-aSPICE અને open-source software ને support બદલ આભાર! aSPICE ઉપયોગ સહાય, Menu Help items અને market description.
+SurrealSpice અને open-source software ને support બદલ આભાર! SurrealSpice ઉપયોગ સહાય, Menu Help items અને market description.
 &lt;br&gt;
 &lt;br&gt;
-aSPICE ની સુવિધાઓ:
+SurrealSpice ની સુવિધાઓ:
 &lt;br&gt;
 - Plain SPICE, SPICE tunneled over SSH.
 &lt;br&gt;
@@ -670,7 +670,7 @@ Known issues:
 - Send text does not send some symbols.
 &lt;br&gt;
 </string>
-    <string name="spice_intro_title">aSPICE: સ્વાભાવિક, સુરક્ષિત SPICE client</string>
+    <string name="spice_intro_title">SurrealSpice: સ્વાભાવિક, સુરક્ષિત SPICE client</string>
     <string name="spice_connection_screen_help_text" tools:ignore="TypographyOther">"
 connection ઉમેરો/edit ઉપર, connection configuration page. નવું SPICE connection ગોઠવો, અથવા હાલનું. ઉપર save button. નીચે configure.
 

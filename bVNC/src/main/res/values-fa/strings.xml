@@ -5,7 +5,7 @@
     <string name="pref_keyboard_type_label_TYPE_NULL">پیش‌فرض (TYPE_NULL)</string>
     <string name="ad_donate_text2">نسخه Pro به شما امکان می دهد این گفتگو را غیرفعال کنید و به شما امکان دسترسی به ویژگی های اضافی را می دهد.</string>
     <string name="snap_one_to_one">به زوم 1:1 تغییر یافت</string>
-    <string name="spice_intro_title">aSPICE: مشتری SPICE بصری و ایمن</string>
+    <string name="spice_intro_title">SurrealSpice: مشتری SPICE بصری و ایمن</string>
     <string name="auto_x_title">AutoX را پیکربندی کنید</string>
     <string name="error_ovirt_auth_failure">خرابی احراز هویتلطفا کاربر و رمز عبور ارائه شده را بررسی کنید.</string>
     <string name="ad_donate_text1">برای حمایت از پروژه با کمک مالی کوچک با خرید نسخه Pro، اینجا را ضربه بزنید.</string>
@@ -467,7 +467,7 @@
     <string name="no_application_to_handle_vpn">این اتصال برای راه اندازی VPN از طریق یک برنامه خارجی تنظیم شده است.برای راه اندازی باید اپلیکیشنی مانند Morpheusly را نصب کنید.</string>
     <string name="port_caption_ssh">پورت SSH</string>
     <string name="arrow_down">فلش رو به پایین</string>
-    <string name="pro_feature_spice">به نظر می رسد سعی کرده اید یک فایل .vv را باز کنید.اگر می‌خواهید اتصالات را به Proxmox یا oVirt درست در داخل برنامه ذخیره کنید و همچنین می‌خواهید فایل‌های vv. را باز کنید، Opaque را خریداری کنید.اگر فقط به پشتیبانی از فایل .vv نیاز دارید، می توانید aSPICE Pro را دریافت کنید.پیوندهای هر دو برنامه را در گفتگوی شروع پیدا کنید.</string>
+    <string name="pro_feature_spice">به نظر می رسد سعی کرده اید یک فایل .vv را باز کنید.اگر می‌خواهید اتصالات را به Proxmox یا oVirt درست در داخل برنامه ذخیره کنید و همچنین می‌خواهید فایل‌های vv. را باز کنید، Opaque را خریداری کنید.اگر فقط به پشتیبانی از فایل .vv نیاز دارید، می توانید SurrealSpice Pro را دریافت کنید.پیوندهای هر دو برنامه را در گفتگوی شروع پیدا کنید.</string>
     <string name="error_vnc_unable_to_connect">اتصال به سرور VNC با دلیل انجام نشد:</string>
     <string name="rdp_password_hint">رمز عبور RDP</string>
     <string name="custom_ca_paste">CA را در اینجا بچسبانید (اگر وارد نمی کنید).</string>
@@ -480,7 +480,7 @@
     <string name="single_right">حالت کشیدن به راست - برای کشیدن/انتخاب انگشت خود را بکشید، انگشت را برای توقف بردارید</string>
     <string name="error_ssh_pwd_auth_fail">احراز هویت به سرور SSH با رمز عبور انجام نشد.لطفا نام کاربری SSH و رمز عبور SSH خود را بررسی کنید.</string>
     <string name="select_vm_title">ماشین مجازی را انتخاب کنید</string>
-    <string name="ad_donate_text_spice">برای اتصالات Proxmox و oVirt، لطفاً با خرید Opaque یا aSPICE Pro به پروژه کمک مالی کنید.نسخه رایگان aSPICE فقط از اتصال مستقیم به ماشین های مجازی KVM پشتیبانی می کند.برای پیوندهای Opaque و aSPICE Pro و همچنین سایر برنامه‌های ما به زیر مراجعه کنید.</string>
+    <string name="ad_donate_text_spice">برای اتصالات Proxmox و oVirt، لطفاً با خرید Opaque یا SurrealSpice Pro به پروژه کمک مالی کنید.نسخه رایگان SurrealSpice فقط از اتصال مستقیم به ماشین های مجازی KVM پشتیبانی می کند.برای پیوندهای Opaque و SurrealSpice Pro و همچنین سایر برنامه‌های ما به زیر مراجعه کنید.</string>
     <string name="enter_password">لطفا رمز عبور را وارد کنید</string>
     <string name="main_screen_help_text">هنگامی که برنامه راه اندازی می شود، صفحه ای با اتصالات ذخیره شده روی آن نمایش داده می شود.
 
@@ -568,10 +568,10 @@
     <string name="vnc_connection_settings">تنظیمات اتصال VNC</string>
     <string name="master_password_enable">🔒 رمز عبور اصلی را فعال کنید</string>
     <string name="new_list_button">لیست جدید</string>
-    <string name="spice_intro_text">از شما برای حمایت از aSPICE و نرم افزار منبع باز به طور کلی سپاسگزاریم!برای راهنمایی در مورد استفاده از aSPICE، به موارد راهنما در منو و توضیحات برنامه موجود در بازار مراجعه کنید.
+    <string name="spice_intro_text">از شما برای حمایت از SurrealSpice و نرم افزار منبع باز به طور کلی سپاسگزاریم!برای راهنمایی در مورد استفاده از SurrealSpice، به موارد راهنما در منو و توضیحات برنامه موجود در بازار مراجعه کنید.
 &lt;br&gt;
 &lt;br&gt;
-لیست فعلی ویژگی های aSPICE شامل:
+لیست فعلی ویژگی های SurrealSpice شامل:
 &lt;br&gt;
 - SPICE ساده، SPICE تونل شده روی SSH.
 &lt;br&gt;

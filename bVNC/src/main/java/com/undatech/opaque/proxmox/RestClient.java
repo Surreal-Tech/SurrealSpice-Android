@@ -140,6 +140,10 @@ public class RestClient {
         params.add(new Parameter(name, value));
     }
 
+    public void clearResponse() {
+        this.response = null;
+    }
+
     public void execute(RequestMethod method) throws IOException {
         switch (method) {
             case GET:
@@ -324,8 +328,8 @@ public class RestClient {
                     connection.setX509KeySignature("");
                     connection.setOvirtCaData("");
                     Log.d(TAG, "Blocking indefinitely until the x509 cert is accepted.");
-                    while (connection.getX509KeySignature().isEmpty() ||
-                            connection.getOvirtCaData().isEmpty()) {
+                    while (connection.getX509KeySignature() == null || connection.getX509KeySignature().isEmpty() ||
+                            connection.getOvirtCaData() == null || connection.getOvirtCaData().isEmpty()) {
                         try {
                             handler.wait();
                         } catch (InterruptedException e) {

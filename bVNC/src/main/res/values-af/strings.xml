@@ -90,7 +90,7 @@
     <string name="ad_donate_text3">As u die projek verder wil ondersteun, volg die volgende skakels na kliëntprogramme vir: </string>
     <string name="ad_donate_text_vnc">Die oopbron-projek het u ondersteuning nodig! Skenk aan ons deur bVNC Pro te koop. Sien hieronder vir skakels na bVNC Pro en ons ander programme.</string>
     <string name="ad_donate_text_rdp">Die oopbron-projek het u ondersteuning nodig! Skenk aan ons deur aRDP Pro te koop, wat klankomleiding ondersteun. Sien hieronder vir skakels na aRDP Pro en ons ander programme.</string>
-    <string name="ad_donate_text_spice">Vir Proxmox- en oVirt-verbindings, skenk asseblief aan die projek deur Opaque of aSPICE Pro te koop. Die gratis weergawe van aSPICE ondersteun slegs direkte verbindings na KVM-virtuele masjiene. Sien hieronder vir skakels na Opaque en aSPICE Pro, asook ons ander programme.</string>
+    <string name="ad_donate_text_spice">Vir Proxmox- en oVirt-verbindings, skenk asseblief aan die projek deur Opaque of SurrealSpice Pro te koop. Die gratis weergawe van SurrealSpice ondersteun slegs direkte verbindings na KVM-virtuele masjiene. Sien hieronder vir skakels na Opaque en SurrealSpice Pro, asook ons ander programme.</string>
 
     <string name="address_caption">VNC-bediener</string>
     <string name="address_caption_hint">VNC-bediener</string>
@@ -492,7 +492,7 @@ As u na \'n vinnige prestasie-hupstoot soek, probeer om die Kleurmodus na \'n la
     <string name="pro_feature_intro">Dit lyk asof u \'n Pro-funksie gebruik. Ondersteun asseblief die projek deur die Pro-weergawe te koop wat ondersteuning vir hierdie funksie het. Kontroleer die intro-dialoog vir skakels na die korrekte program.</string>
     <string name="pro_feature_generic">Dit lyk asof u \'n Pro-funksie gebruik. Ondersteun asseblief die projek deur die Pro-weergawe te koop wat ondersteuning vir hierdie funksie het. \'n Skakel na die Pro-weergawe is beskikbaar in die aanvangsdialoog.</string>
     <string name="pro_feature_rdp">Dit lyk asof u probeer het om \'n .rdp-lêer oop te maak wat \'n Pro-funksie is. Ondersteun asseblief die projek deur aRDP Pro te koop, wat .rdp-lêers ondersteun. \'n Skakel na die aRDP Pro-weergawe is beskikbaar in die aanvangsdialoog.</string>
-    <string name="pro_feature_spice">Dit lyk asof u probeer het om \'n .vv-lêer oop te maak. As u verbindings na Proxmox of oVirt direk in die program wil stoor en ook .vv-lêers wil oopmaak, oorweeg om Opaque te koop. As u slegs .vv-lêer-ondersteuning benodig, kan u aSPICE Pro kry. Vind skakels na beide programme in die aanvangsdialoog.</string>
+    <string name="pro_feature_spice">Dit lyk asof u probeer het om \'n .vv-lêer oop te maak. As u verbindings na Proxmox of oVirt direk in die program wil stoor en ook .vv-lêers wil oopmaak, oorweeg om Opaque te koop. As u slegs .vv-lêer-ondersteuning benodig, kan u SurrealSpice Pro kry. Vind skakels na beide programme in die aanvangsdialoog.</string>
 
     <string name="rdp_address_caption_hint">RDP-bediener</string>
     <string name="rdp_adv_console_mode">Konsole-modus</string>
@@ -693,10 +693,10 @@ Wanneer u \'n verbinding byvoeg of wysig, sal u \'n verbindingskonfigurasie-blad
         <item>@string/connection_type_spice_over_ssh</item>
     </string-array>
     <string name="spice_intro_text">
-Dankie dat u aSPICE en oopbron-sagteware in die algemeen ondersteun! Vir hulp met die gebruik van aSPICE, sien die Hulp-items in die Kieslys, en die beskrywing van die program in die mark.
+Dankie dat u SurrealSpice en oopbron-sagteware in die algemeen ondersteun! Vir hulp met die gebruik van SurrealSpice, sien die Hulp-items in die Kieslys, en die beskrywing van die program in die mark.
 &lt;br&gt;
 &lt;br&gt;
-Huidige lys van aSPICE-funksies sluit in:
+Huidige lys van SurrealSpice-funksies sluit in:
 &lt;br&gt;
 - Gewone SPICE, SPICE getunnel oor SSH.
 &lt;br&gt;
@@ -746,7 +746,7 @@ Bekende probleme:
 - Stuur teks stuur nie sommige simbole nie.
 &lt;br&gt;
 </string>
-    <string name="spice_intro_title">aSPICE: Intuïtiewe, veilige SPICE-kliënt</string>
+    <string name="spice_intro_title">SurrealSpice: Intuïtiewe, veilige SPICE-kliënt</string>
     <string name="spice_connection_screen_help_text" tools:ignore="TypographyOther">"
 Wanneer u \'n verbinding byvoeg of wysig, sal u \'n verbindingskonfigurasie-bladsy sien. Hier kan u \'n nuwe SPICE-verbinding opstel of \'n bestaande een kies. Bo-aan is \'n knoppie wat u toelaat om die verbinding te stoor. Daaronder is waar u u verbinding instel.
 

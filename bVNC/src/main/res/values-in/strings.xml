@@ -90,7 +90,7 @@
     <string name="ad_donate_text3">Jika Anda ingin mendukung proyek lebih lanjut, ikuti tautan berikut untuk tautan ke aplikasi klien untuk: </string>
     <string name="ad_donate_text_vnc">Proyek Open Source membutuhkan dukungan Anda! Donasikan kepada kami dengan membeli bVNC Pro. Lihat di bawah untuk tautan ke bVNC Pro dan aplikasi kami lainnya.</string>
     <string name="ad_donate_text_rdp">Proyek Open Source membutuhkan dukungan Anda! Donasikan kepada kami dengan membeli aRDP Pro, yang mendukung pengalihan suara. Lihat di bawah untuk tautan ke aRDP Pro dan aplikasi kami lainnya.</string>
-    <string name="ad_donate_text_spice">Untuk koneksi Proxmox dan oVirt, harap donasikan ke proyek dengan membeli Opaque atau aSPICE Pro. Versi Gratis aSPICE hanya mendukung koneksi langsung ke mesin virtual KVM. Lihat di bawah untuk tautan ke Opaque dan aSPICE Pro, serta aplikasi kami lainnya.</string>
+    <string name="ad_donate_text_spice">Untuk koneksi Proxmox dan oVirt, harap donasikan ke proyek dengan membeli Opaque atau SurrealSpice Pro. Versi Gratis SurrealSpice hanya mendukung koneksi langsung ke mesin virtual KVM. Lihat di bawah untuk tautan ke Opaque dan SurrealSpice Pro, serta aplikasi kami lainnya.</string>
 
     <string name="address_caption">Server VNC</string>
     <string name="address_caption_hint">Server VNC</string>
@@ -491,7 +491,7 @@ Jika Anda mencari peningkatan kinerja cepat, coba atur Mode Warna ke nilai yang 
     <string name="pro_feature_intro">Sepertinya Anda menggunakan fitur Pro. Harap dukung proyek dengan membeli versi Pro yang mendukung fitur ini. Harap periksa dialog intro untuk tautan ke aplikasi yang benar.</string>
     <string name="pro_feature_generic">Sepertinya Anda menggunakan fitur Pro. Harap dukung proyek dengan membeli versi Pro yang mendukung fitur ini. Tautan ke versi Pro tersedia di dialog awal.</string>
     <string name="pro_feature_rdp">Sepertinya Anda mencoba membuka file .rdp yang merupakan fitur Pro. Harap dukung proyek dengan membeli aRDP Pro, yang mendukung file .rdp. Tautan ke versi aRDP Pro tersedia di dialog awal.</string>
-    <string name="pro_feature_spice">Sepertinya Anda mencoba membuka file .vv. Jika Anda ingin menyimpan koneksi ke Proxmox atau oVirt langsung di dalam aplikasi dan juga ingin membuka file .vv, pertimbangkan untuk membeli Opaque. Jika Anda hanya memerlukan dukungan file .vv, Anda bisa mendapatkan aSPICE Pro. Temukan tautan ke kedua aplikasi di dialog awal.</string>
+    <string name="pro_feature_spice">Sepertinya Anda mencoba membuka file .vv. Jika Anda ingin menyimpan koneksi ke Proxmox atau oVirt langsung di dalam aplikasi dan juga ingin membuka file .vv, pertimbangkan untuk membeli Opaque. Jika Anda hanya memerlukan dukungan file .vv, Anda bisa mendapatkan SurrealSpice Pro. Temukan tautan ke kedua aplikasi di dialog awal.</string>
 
     <string name="rdp_address_caption_hint">Server RDP</string>
     <string name="rdp_adv_console_mode">Mode Konsol</string>
@@ -691,10 +691,10 @@ Saat Anda menambahkan atau mengedit koneksi, Anda akan melihat halaman konfigura
         <item>@string/connection_type_spice_over_ssh</item>
     </string-array>
     <string name="spice_intro_text">
-Terima kasih telah mendukung aSPICE dan perangkat lunak open-source secara umum! Untuk bantuan penggunaan aSPICE, lihat item Bantuan di Menu, dan deskripsi aplikasi di market.
+Terima kasih telah mendukung SurrealSpice dan perangkat lunak open-source secara umum! Untuk bantuan penggunaan SurrealSpice, lihat item Bantuan di Menu, dan deskripsi aplikasi di market.
 &lt;br&gt;
 &lt;br&gt;
-Daftar fitur aSPICE saat ini meliputi:
+Daftar fitur SurrealSpice saat ini meliputi:
 &lt;br&gt;
 - SPICE Biasa, SPICE ditolong melalui SSH.
 &lt;br&gt;
@@ -744,7 +744,7 @@ Masalah yang diketahui:
 - Kirim teks tidak mengirim beberapa simbol.
 &lt;br&gt;
 </string>
-    <string name="spice_intro_title">aSPICE: Klien SPICE yang intuitif dan aman</string>
+    <string name="spice_intro_title">SurrealSpice: Klien SPICE yang intuitif dan aman</string>
     <string name="spice_connection_screen_help_text" tools:ignore="TypographyOther">"
 Saat Anda menambahkan atau mengedit koneksi, Anda akan melihat halaman konfigurasi koneksi. Di sini Anda dapat mengatur koneksi SPICE baru, atau memilih yang sudah ada. Di bagian atas terdapat tombol yang memungkinkan Anda menyimpan koneksi. Di bawahnya adalah tempat Anda mengonfigurasi koneksi Anda.
 

@@ -59,6 +59,7 @@ public class ConnectionBean extends AbstractConnectionBean implements Comparable
 
     private String connectionConfigFile = null;
     private String newConnectionString = "";
+    private String otpCode = "";
 
     public ConnectionBean(Context context) {
         String inputMode = TouchInputHandlerDirectSwipePan.ID;
@@ -295,12 +296,14 @@ public class ConnectionBean extends AbstractConnectionBean implements Comparable
 
     @Override
     public String getConnectionTypeString() {
-        return "";
+        return getConnectionType() == 2 ? "SPICE with API" : "";
     }
 
     @Override
     public void setConnectionTypeString(String connectionTypeString) {
-
+        if ("Proxmox VE".equals(connectionTypeString) || "SPICE with API".equals(connectionTypeString)) {
+            setConnectionType(2);
+        }
     }
 
     @Override
@@ -315,31 +318,33 @@ public class ConnectionBean extends AbstractConnectionBean implements Comparable
 
     @Override
     public String getHostname() {
-        return null;
+        return getAddress();
     }
 
     @Override
     public void setHostname(String hostname) {
-
+        setAddress(hostname);
     }
 
     @Override
     public String getVmname() {
-        return null;
+        // Direct SPICE does not use the legacy RDP domain field; use it for the saved Proxmox VM ID.
+        return getRdpDomain();
     }
 
     @Override
     public void setVmname(String vmname) {
-
+        setRdpDomain(vmname);
     }
 
     @Override
     public String getOtpCode() {
-        return null;
+        return otpCode;
     }
 
     @Override
     public void setOtpCode(String otpCode) {
+        this.otpCode = otpCode == null ? "" : otpCode;
     }
 
     @Override

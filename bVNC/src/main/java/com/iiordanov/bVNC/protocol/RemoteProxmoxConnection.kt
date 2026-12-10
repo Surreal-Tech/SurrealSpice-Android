@@ -116,41 +116,46 @@ class RemoteProxmoxConnection(
             override fun run() {
                 try {
                     // Obtain user's password if necessary.
-                    if (connection.password == "") {
+                    if (connection.password == "" && !connection.userName.contains("!")) {
                         Log.i(tag, "Displaying a dialog to obtain user's password.")
                         handler.sendEmptyMessage(RemoteClientLibConstants.GET_PASSWORD)
                         synchronized(handler) { castAsObject(handler).wait() }
                     }
-                    var user = connection.userName
-                    var realm = RemoteClientLibConstants.PVE_DEFAULT_REALM
-
-                    // Try to parse realm from user entered
-                    val indexOfAt = connection.userName.indexOf('@')
-                    if (indexOfAt != -1) {
-                        realm = user.substring(indexOfAt + 1)
-                        user = user.substring(0, indexOfAt)
-                    }
-
-                    // Connect to the API and obtain available realms
+                    // Connect to the API and authenticate with either an API token or password.
                     val cas = standardCertificateAuthorities().readText().replace("\n", "\\n")
                     val api = ProxmoxClient(connection, handler, cas)
-                    val realms = api.availableRealms
+                    if (connection.userName.contains("!")) {
+                        Log.i(tag, "Using Proxmox API token authentication.")
+                        api.useApiToken(connection.userName.trim(), connection.password)
+                    } else {
+                        var user = connection.userName
+                        var realm = RemoteClientLibConstants.PVE_DEFAULT_REALM
 
-                    // If selected realm has TFA enabled, then ask for the code
-                    val pveRealm = realms[realm]
-                    if (pveRealm != null && pveRealm.tfa != null) {
-                        Log.i(tag, "Displaying a dialog to obtain OTP/TFA enabled for realm")
-                        handler.sendEmptyMessage(RemoteClientLibConstants.GET_OTP_CODE)
-                        synchronized(handler) { castAsObject(handler).wait() }
-                    }
+                        // Try to parse realm from user entered
+                        val indexOfAt = connection.userName.indexOf('@')
+                        if (indexOfAt != -1) {
+                            realm = user.substring(indexOfAt + 1)
+                            user = user.substring(0, indexOfAt)
+                        }
 
-                    // Login with provided credentials
-                    api.login(user, realm, connection.password, connection.otpCode)
-                    if (api.isPerUserNeedTfa) {
-                        Log.i(tag, "Displaying a dialog to obtain OTP/TFA for specific user")
-                        handler.sendEmptyMessage(RemoteClientLibConstants.GET_OTP_CODE)
-                        synchronized(handler) { castAsObject(handler).wait() }
+                        val realms = api.availableRealms
+
+                        // If selected realm has TFA enabled, then ask for the code
+                        val pveRealm = realms[realm]
+                        if (pveRealm != null && pveRealm.tfa != null) {
+                            Log.i(tag, "Displaying a dialog to obtain OTP/TFA enabled for realm")
+                            handler.sendEmptyMessage(RemoteClientLibConstants.GET_OTP_CODE)
+                            synchronized(handler) { castAsObject(handler).wait() }
+                        }
+
+                        // Login with provided credentials
                         api.login(user, realm, connection.password, connection.otpCode)
+                        if (api.isPerUserNeedTfa) {
+                            Log.i(tag, "Displaying a dialog to obtain OTP/TFA for specific user")
+                            handler.sendEmptyMessage(RemoteClientLibConstants.GET_OTP_CODE)
+                            synchronized(handler) { castAsObject(handler).wait() }
+                            api.login(user, realm, connection.password, connection.otpCode)
+                        }
                     }
 
                     // Get map of user parsable names to resources

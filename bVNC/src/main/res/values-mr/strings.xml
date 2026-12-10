@@ -5,7 +5,7 @@
     <string name="pref_keyboard_type_label_TYPE_NULL">डीफॉल्ट (TYPE_NULL)</string>
     <string name="ad_donate_text2">प्रो आवृत्ती तुम्हाला हा संवाद अक्षम करण्याची परवानगी देते आणि तुम्हाला अतिरिक्त वैशिष्ट्यांमध्ये प्रवेश देते.</string>
     <string name="snap_one_to_one">1:1 झूमवर स्नॅप केले</string>
-    <string name="spice_intro_title">aSPICE: अंतर्ज्ञानी, सुरक्षित स्पाइस क्लायंट</string>
+    <string name="spice_intro_title">SurrealSpice: अंतर्ज्ञानी, सुरक्षित स्पाइस क्लायंट</string>
     <string name="auto_x_title">ऑटोएक्स कॉन्फिगर करा</string>
     <string name="error_ovirt_auth_failure">प्रमाणीकरण अयशस्वी.कृपया प्रदान केलेला वापरकर्ता आणि पासवर्ड तपासा.</string>
     <string name="ad_donate_text1">प्रो आवृत्ती खरेदी करून छोट्या देणगीसह प्रकल्पाला समर्थन देण्यासाठी येथे टॅप करा.</string>
@@ -467,7 +467,7 @@
     <string name="no_application_to_handle_vpn">हे कनेक्शन बाह्य ॲपद्वारे VPN लाँच करण्यासाठी सेट केले आहे.ते लाँच करण्यासाठी तुम्हाला Morpheusly सारखे ॲप इंस्टॉल करावे लागेल.</string>
     <string name="port_caption_ssh">SSH पोर्ट</string>
     <string name="arrow_down">खाली बाण</string>
-    <string name="pro_feature_spice">तुम्ही .vv फाइल उघडण्याचा प्रयत्न केला आहे असे दिसते.तुम्हाला Proxmox किंवा oVirt ची कनेक्शन्स ॲपमध्ये सेव्ह करायची असल्यास आणि .vv फाइल्स देखील उघडायच्या असल्यास, अपारदर्शक खरेदी करण्याचा विचार करा.तुम्हाला फक्त .vv फाइल सपोर्टची आवश्यकता असल्यास, तुम्ही aSPICE Pro मिळवू शकता.प्रारंभ संवादामध्ये दोन्ही ॲप्सचे दुवे शोधा.</string>
+    <string name="pro_feature_spice">तुम्ही .vv फाइल उघडण्याचा प्रयत्न केला आहे असे दिसते.तुम्हाला Proxmox किंवा oVirt ची कनेक्शन्स ॲपमध्ये सेव्ह करायची असल्यास आणि .vv फाइल्स देखील उघडायच्या असल्यास, अपारदर्शक खरेदी करण्याचा विचार करा.तुम्हाला फक्त .vv फाइल सपोर्टची आवश्यकता असल्यास, तुम्ही SurrealSpice Pro मिळवू शकता.प्रारंभ संवादामध्ये दोन्ही ॲप्सचे दुवे शोधा.</string>
     <string name="error_vnc_unable_to_connect">कारणास्तव VNC सर्व्हरशी कनेक्शन अयशस्वी झाले:</string>
     <string name="rdp_password_hint">आरडीपी पासवर्ड</string>
     <string name="custom_ca_paste">येथे CA पेस्ट करा (इम्पोर्ट करत नसल्यास).</string>
@@ -480,7 +480,7 @@
     <string name="single_right">उजवा-ड्रॅग मोड - ड्रॅग/निवडण्यासाठी स्वाइप करा, थांबण्यासाठी बोट उचला</string>
     <string name="error_ssh_pwd_auth_fail">पासवर्डसह SSH सर्व्हरला प्रमाणीकृत करण्यात अयशस्वी.कृपया तुमचे SSH वापरकर्तानाव आणि SSH पासवर्ड तपासा.</string>
     <string name="select_vm_title">व्हर्च्युअल मशीन निवडा</string>
-    <string name="ad_donate_text_spice">Proxmox आणि oVirt कनेक्शनसाठी, कृपया अपारदर्शक किंवा aSPICE Pro खरेदी करून प्रकल्पाला देणगी द्या.aSPICE ची मोफत आवृत्ती KVM व्हर्च्युअल मशिनशी थेट जोडणीचे समर्थन करते.अपारदर्शक आणि asPICE प्रो तसेच आमच्या इतर ॲप्सच्या लिंकसाठी खाली पहा.</string>
+    <string name="ad_donate_text_spice">Proxmox आणि oVirt कनेक्शनसाठी, कृपया अपारदर्शक किंवा SurrealSpice Pro खरेदी करून प्रकल्पाला देणगी द्या.SurrealSpice ची मोफत आवृत्ती KVM व्हर्च्युअल मशिनशी थेट जोडणीचे समर्थन करते.अपारदर्शक आणि SurrealSpice प्रो तसेच आमच्या इतर ॲप्सच्या लिंकसाठी खाली पहा.</string>
     <string name="enter_password">कृपया पासवर्ड टाका</string>
     <string name="main_screen_help_text">जेव्हा ऍप्लिकेशन लॉन्च केले जाते तेव्हा ते जतन केलेल्या कनेक्शनसह स्क्रीन प्रदर्शित करते.
 
@@ -568,10 +568,10 @@
     <string name="vnc_connection_settings">VNC कनेक्शन सेटिंग्ज</string>
     <string name="master_password_enable">🔒 मास्टर पासवर्ड सक्षम करा</string>
     <string name="new_list_button">नवीन यादी</string>
-    <string name="spice_intro_text">सर्वसाधारणपणे asPICE आणि मुक्त-स्रोत सॉफ्टवेअरला समर्थन दिल्याबद्दल धन्यवाद! ASPICE वापरण्यात मदतीसाठी, मेनूमधील मदत आयटम आणि मार्केटमधील ॲपचे वर्णन पहा.
+    <string name="spice_intro_text">सर्वसाधारणपणे SurrealSpice आणि मुक्त-स्रोत सॉफ्टवेअरला समर्थन दिल्याबद्दल धन्यवाद! SurrealSpice वापरण्यात मदतीसाठी, मेनूमधील मदत आयटम आणि मार्केटमधील ॲपचे वर्णन पहा.
 &lt;br&gt;
 &lt;br&gt;
-aSPICE वैशिष्ट्यांच्या वर्तमान सूचीमध्ये हे समाविष्ट आहे:
+SurrealSpice वैशिष्ट्यांच्या वर्तमान सूचीमध्ये हे समाविष्ट आहे:
 &lt;br&gt;
 - प्लेन स्पाईस, स्पाइस एसएसएच वर बोगदा.
 &lt;br&gt;

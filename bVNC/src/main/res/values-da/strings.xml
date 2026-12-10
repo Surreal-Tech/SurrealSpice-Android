@@ -90,7 +90,7 @@
     <string name="ad_donate_text3">Hvis du ønsker at støtte projektet yderligere, følg disse links til klientapps til: </string>
     <string name="ad_donate_text_vnc">Open source-projektet har brug for din støtte! Donér ved at købe bVNC Pro. Se nedenfor for links til bVNC Pro og vores andre apps.</string>
     <string name="ad_donate_text_rdp">Open source-projektet har brug for din støtte! Donér ved at købe aRDP Pro, som understøtter lydomdirigeringen. Se nedenfor for links til aRDP Pro og vores andre apps.</string>
-    <string name="ad_donate_text_spice">For Proxmox- og oVirt-forbindelser bedes du donere til projektet ved at købe Opaque eller aSPICE Pro. Gratisversionen af aSPICE understøtter kun direkte forbindelser til KVM-virtuelle maskiner. Se nedenfor for links til Opaque og aSPICE Pro samt vores andre apps.</string>
+    <string name="ad_donate_text_spice">For Proxmox- og oVirt-forbindelser bedes du donere til projektet ved at købe Opaque eller SurrealSpice Pro. Gratisversionen af SurrealSpice understøtter kun direkte forbindelser til KVM-virtuelle maskiner. Se nedenfor for links til Opaque og SurrealSpice Pro samt vores andre apps.</string>
 
     <string name="address_caption">VNC-server</string>
     <string name="address_caption_hint">VNC-server</string>
@@ -491,7 +491,7 @@ Hvis du søger en hurtig ydelsesforøgelse, kan du prøve at indstille farvetils
     <string name="pro_feature_intro">Det ser ud til, at du bruger en Pro-funktion. Støt venligst projektet ved at købe Pro-versionen, som understøtter denne funktion. Se startdialogen for links til den korrekte app.</string>
     <string name="pro_feature_generic">Det ser ud til, at du bruger en Pro-funktion. Støt venligst projektet ved at købe Pro-versionen, som understøtter denne funktion. Et link til Pro-versionen findes i startdialogen.</string>
     <string name="pro_feature_rdp">Det ser ud til, at du forsøgte at åbne en .rdp-fil, som er en Pro-funktion. Støt venligst projektet ved at købe aRDP Pro, som understøtter .rdp-filer. Et link til aRDP Pro-versionen findes i startdialogen.</string>
-    <string name="pro_feature_spice">Det ser ud til, at du forsøgte at åbne en .vv-fil. Hvis du ønsker at gemme forbindelser til Proxmox eller oVirt direkte i appen og også vil åbne .vv-filer, kan du overveje at købe Opaque. Hvis du kun har brug for .vv-filunderstøttelse, kan du få aSPICE Pro. Find links til begge apps i startdialogen.</string>
+    <string name="pro_feature_spice">Det ser ud til, at du forsøgte at åbne en .vv-fil. Hvis du ønsker at gemme forbindelser til Proxmox eller oVirt direkte i appen og også vil åbne .vv-filer, kan du overveje at købe Opaque. Hvis du kun har brug for .vv-filunderstøttelse, kan du få SurrealSpice Pro. Find links til begge apps i startdialogen.</string>
 
     <string name="rdp_address_caption_hint">RDP-server</string>
     <string name="rdp_adv_console_mode">Konsolmodus</string>
@@ -691,10 +691,10 @@ Når du tilføjer eller redigerer en forbindelse, vises en forbindelseskonfigura
         <item>@string/connection_type_spice_over_ssh</item>
     </string-array>
     <string name="spice_intro_text">
-Tak fordi du støtter aSPICE og open source-software generelt! For hjælp til brug af aSPICE, se Hjælp-elementerne i menuen og beskrivelsen af appen i butikken.
+Tak fordi du støtter SurrealSpice og open source-software generelt! For hjælp til brug af SurrealSpice, se Hjælp-elementerne i menuen og beskrivelsen af appen i butikken.
 &lt;br&gt;
 &lt;br&gt;
-Aktuel liste over aSPICE-funktioner:
+Aktuel liste over SurrealSpice-funktioner:
 &lt;br&gt;
 - Simpel SPICE, SPICE tunneleret over SSH.
 &lt;br&gt;
@@ -744,7 +744,7 @@ Kendte problemer:
 - Send tekst sender ikke alle symboler.
 &lt;br&gt;
 </string>
-    <string name="spice_intro_title">aSPICE: Intuitiv, sikker SPICE-klient</string>
+    <string name="spice_intro_title">SurrealSpice: Intuitiv, sikker SPICE-klient</string>
     <string name="spice_connection_screen_help_text" tools:ignore="TypographyOther">"
 Når du tilføjer eller redigerer en forbindelse, vises en forbindelseskonfigurationsside. Her kan du konfigurere en ny SPICE-forbindelse eller vælge en eksisterende. Øverst er der en knap, der giver dig mulighed for at gemme forbindelsen. Nedenfor konfigurerer du din forbindelse.
 

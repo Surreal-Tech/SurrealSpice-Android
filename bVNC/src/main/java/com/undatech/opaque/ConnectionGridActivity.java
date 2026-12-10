@@ -142,6 +142,7 @@ public class ConnectionGridActivity extends AppCompatActivity implements GetText
             alertDialogBuilder.setTitle(getString(R.string.connection_edit_delete_prompt) + " " + gridItemText + " ?");
             List<CharSequence> options = new ArrayList<>();
             options.add(getString(R.string.connection_edit));
+            options.add(getString(R.string.connection_copy));
             options.add(getString(R.string.connection_delete));
             if (shortcutCreationSupported()) {
                 options.add(getString(R.string.connection_add_shortcut));
@@ -151,6 +152,8 @@ public class ConnectionGridActivity extends AppCompatActivity implements GetText
                 String choice = cs[item].toString();
                 if (getString(R.string.connection_edit).equals(choice)) {
                     editConnection(v);
+                } else if (getString(R.string.connection_copy).equals(choice)) {
+                    copyConnection(v);
                 } else if (getString(R.string.connection_delete).equals(choice)) {
                     deleteConnection(v);
                 } else if (getString(R.string.connection_add_shortcut).equals(choice)) {
@@ -314,6 +317,29 @@ public class ConnectionGridActivity extends AppCompatActivity implements GetText
         if (connection != null) {
             Log.d(TAG, "editConnection - Editing Opaque with file: " + connection.getFilename());
             intent.putExtra(Constants.OPAQUE_CONNECTION_TO_EDIT_INTENT_KEY, connection.getFilename());
+        }
+    }
+
+    private void copyConnection(View v) {
+        Log.d(TAG, "copyConnection - Copying an existing connection");
+        String runtimeId = ((TextView) v.findViewById(R.id.grid_item_id)).getText().toString();
+        Connection existingConnection = getConnectionLoader(this).getConnectionsById().get(runtimeId);
+        if (existingConnection == null) {
+            Log.e(TAG, "copyConnection: connection not found for id " + runtimeId);
+            return;
+        }
+        if (existingConnection instanceof ConnectionBean) {
+            ConnectionBean existingBean = (ConnectionBean) existingConnection;
+            ConnectionBean newBean = new ConnectionBean(this);
+            newBean.populateFromContentValues(existingBean.Gen_getValues());
+            newBean.set_Id(0);
+            newBean.setNickname("SurrealSpice_Copy");
+            newBean.save(this);
+            Intent intent = new Intent(ConnectionGridActivity.this, Utils.getConnectionSetupClass(this));
+            intent.putExtra("isNewConnection", false);
+            intent.putExtra(CONNECTION_TO_EDIT_INTENT_KEY, newBean.getId());
+            startActivity(intent);
+            recreate();
         }
     }
 
@@ -552,12 +578,6 @@ public class ConnectionGridActivity extends AppCompatActivity implements GetText
         inflater.inflate(R.menu.grid_view_activity_actions, menu);
         MenuItem actionMasterPassword = menu.findItem(R.id.actionMasterPassword);
         actionMasterPassword.setChecked(Utils.querySharedPreferenceBoolean(this, Constants.masterPasswordEnabledTag));
-        // The Morpheusly icon is multicolour; suppress AppCompat's default
-        // textColorPrimary tint so the brand blue/light-blue palette is preserved.
-        MenuItem morpheusly = menu.findItem(R.id.actionMorpheusly);
-        if (morpheusly != null) {
-            MenuItemCompat.setIconTintList(morpheusly, null);
-        }
         CustomClientConfigFileReader configReader = App.getConfigFileReader();
         if (configReader != null) {
             Utils.setMenuItemVisibilityViaConfig(
@@ -730,8 +750,13 @@ public class ConnectionGridActivity extends AppCompatActivity implements GetText
         createMainScreenDialog(this);
     }
 
+    public void showThankYou(View item) {
+        Log.d(TAG, "showThankYou: Showing thank you dialog.");
+        Utils.createDialog(this, R.string.thank_you_message);
+    }
+
     public void showSupportForum(View item) {
-        startUriIntent(this, "https://groups.google.com/forum/#!forum/bvnc-ardp-aspice-opaque-remote-desktop-clients");
+        Utils.createDialog(this, R.string.upcoming_in_future_releases);
     }
 
     public void emailUs(View item) {
@@ -751,7 +776,7 @@ public class ConnectionGridActivity extends AppCompatActivity implements GetText
     }
 
     public void reportBug(View item) {
-        startUriIntent(this, "https://github.com/iiordanov/remote-desktop-clients/issues");
+        Utils.createDialog(this, R.string.upcoming_in_future_releases);
     }
 
     public void rateApp(View item) {
@@ -775,6 +800,6 @@ public class ConnectionGridActivity extends AppCompatActivity implements GetText
     }
 
     public void previousVersions(View item) {
-        startUriIntent(this, "https://github.com/iiordanov/remote-desktop-clients/releases");
+        Utils.createDialog(this, R.string.upcoming_in_future_releases);
     }
 }

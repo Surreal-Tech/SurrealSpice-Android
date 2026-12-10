@@ -56,6 +56,7 @@ public class ConnectionSetupActivity extends Activity {
     private EditText vmname = null;
     private EditText user = null;
     private EditText password = null;
+    private TextView proxmoxApiTokenHelp = null;
     private CheckBox keepPass = null;
 
     private Context appContext = null;
@@ -77,6 +78,7 @@ public class ConnectionSetupActivity extends Activity {
         vmname = findViewById(R.id.vmname);
         user = findViewById(R.id.user);
         password = findViewById(R.id.password);
+        proxmoxApiTokenHelp = findViewById(R.id.proxmoxApiTokenHelp);
         keepPass = findViewById(R.id.checkboxKeepPassword);
 
         Button advancedSettingsButton = findViewById(R.id.advancedSettingsButton);
@@ -106,6 +108,7 @@ public class ConnectionSetupActivity extends Activity {
                     Log.d(TAG, "Selected connection type: " +
                             position + " " + ((TextView) view).getText());
                 }
+                updateProxmoxApiTokenHelp();
             }
 
             @Override
@@ -267,6 +270,7 @@ public class ConnectionSetupActivity extends Activity {
             prefillApplied = true;
         }
         updateViewsFromPreferences();
+        updateProxmoxApiTokenHelp();
         if (newConnection && prefillApplied && !connectionTypePromptShown) {
             int port = getIntent().getIntExtra(Constants.PREFILL_PORT, -1);
             if (port == 443) {
@@ -274,6 +278,15 @@ public class ConnectionSetupActivity extends Activity {
                 showConnectionTypeDialog();
             }
         }
+    }
+
+    private void updateProxmoxApiTokenHelp() {
+        if (proxmoxApiTokenHelp == null || spinnerConnectionType.getSelectedItem() == null) {
+            return;
+        }
+        String selectedType = spinnerConnectionType.getSelectedItem().toString();
+        proxmoxApiTokenHelp.setVisibility(
+                getString(R.string.connection_type_pve).equals(selectedType) ? View.VISIBLE : View.GONE);
     }
 
     private void applyPrefillFromIntent() {

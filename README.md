@@ -1,6 +1,6 @@
 # Intro
 
-This is the source code for bVNC, aRDP, aSPICE and Opaque, four remote desktop
+This is the source code for bVNC, aRDP, SurrealSpice and Opaque, four remote desktop
 clients for Android.
 
 Please see the LICENSE file for information on how the source is licensed.
@@ -15,13 +15,13 @@ aRDP is a RDP client. It's released as a donation version at, [aRDP Pro](https:/
 and as a free version at [aRDP](https://play.google.com/store/apps/details?id=com.iiordanov.freeaRDP)
 and [IzzyOnDroid](https://apt.izzysoft.de/packages/com.iiordanov.freeaRDP)
 
-aSPICE is a SPICE Protocol client. It's available as a donation version at [aSPICE Pro](https://play.google.com/store/apps/details?id=com.iiordanov.aSPICE),
-and as a free version at [aSPICE](https://play.google.com/store/apps/details?id=com.iiordanov.freeaSPICE)
+SurrealSpice is a SPICE Protocol client. It's available as a donation version at [SurrealSpice Pro](https://play.google.com/store/apps/details?id=com.iiordanov.SurrealSpice),
+and as a free version at [SurrealSpice](https://play.google.com/store/apps/details?id=com.iiordanov.freeSurrealSpice)
 
 Opaque is an oVirt, RHEV, and Proxmox client available at [Opaque](https://play.google.com/store/apps/details?id=com.undatech.opaque)
 
 The donation versions are also available on Amazon App Store at
-[bVNC](https://www.amazon.ca/Unda-Tech-VNC-Pro-Viewer/dp/B00OWZYE1A), [aRDP](https://www.amazon.ca/Unda-Tech-RDP-Pro-Client/dp/B00OX1RBAO), [aSPICE](https://www.amazon.ca/aSPICE-Pro-Secure-SPICE-Client/dp/B07B6K9BDB), [Opaque](https://www.amazon.ca/Opaque-oVirt-RHEV-Proxmox-Client/dp/B07HMTYT1L).
+[bVNC](https://www.amazon.ca/Unda-Tech-VNC-Pro-Viewer/dp/B00OWZYE1A), [aRDP](https://www.amazon.ca/Unda-Tech-RDP-Pro-Client/dp/B00OX1RBAO), [SurrealSpice](https://www.amazon.ca/SurrealSpice-Pro-Secure-SPICE-Client/dp/B07B6K9BDB), [Opaque](https://www.amazon.ca/Opaque-oVirt-RHEV-Proxmox-Client/dp/B07HMTYT1L).
 
 ## Apple App Store Links
 
@@ -29,9 +29,9 @@ bVNC Pro is available at [bVNC Pro](https://apps.apple.com/app/bvnc-pro/id150646
 
 aRDP is available at [aRDP Pro](https://apps.apple.com/app/ardp-pro/id1620745523)
 
-aSPICE Pro is available at [aSPICE Pro](https://apps.apple.com/app/aspice-pro/id1560593107).
+SurrealSpice Pro is available at [SurrealSpice Pro](https://apps.apple.com/app/SurrealSpice-pro/id1560593107).
 
-Find bVNC Pro, aRDP Pro, and aSPICE Pro for MacOS and iOS source code
+Find bVNC Pro, aRDP Pro, and SurrealSpice Pro for MacOS and iOS source code
 [here](https://gitlab.com/iiordanov/remote-desktop-clients-ios)
 
 # Links to Pro APKs
@@ -40,7 +40,7 @@ You can always get the latest Pro versions by supporting us as a Patreon member 
 
 [bVNC Pro](https://www.patreon.com/posts/113067871)
 [aRDP Pro](https://www.patreon.com/posts/113067997)
-[aSPICE Pro](https://www.patreon.com/posts/113067946)
+[SurrealSpice Pro](https://www.patreon.com/posts/113067946)
 [Opaque](https://www.patreon.com/posts/113067670)
 
 # Releases
@@ -147,10 +147,10 @@ Welcome screen, browsing to the remote-desktop-clients directory and selecting i
 
 ## Custom Certificate Authority
 
-You can add custom CAs for aSPICE and Opaque in remoteClientLib/certificate_authorities/. They will be merged with the
+You can add custom CAs for SurrealSpice and Opaque in remoteClientLib/certificate_authorities/. They will be merged with the
 ca-bundle.crt provided to the app to validate your self-signed server certs if you have any.
 
-## Generating Keyboard Layouts for aSPICE and Opaque
+## Generating Keyboard Layouts for SurrealSpice and Opaque
 
 The directory `bVNC/layouts` contains a utiliy `convert.py` that can be used to generate new layouts for the desktop clients.
 
@@ -201,4 +201,4 @@ https://github.com/iiordanov/remote-desktop-clients/issues
 
 Questions and general discussion should be posted at the following forum:
 
-https://groups.google.com/forum/#!forum/bvnc-ardp-aspice-opaque-remote-desktop-clients
+https://groups.google.com/forum/#!forum/bvnc-ardp-SurrealSpice-opaque-remote-desktop-clients

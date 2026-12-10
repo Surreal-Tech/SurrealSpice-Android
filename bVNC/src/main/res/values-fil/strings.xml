@@ -90,7 +90,7 @@
     <string name="ad_donate_text3">Kung nais ninyong suportahan ang proyekto nang higit pa, sundan ang mga sumusunod na link para sa mga link sa mga client app para sa: </string>
     <string name="ad_donate_text_vnc">Kailangan ng suporta ng Open Source na proyekto! Mag-donate sa amin sa pamamagitan ng pagbili ng bVNC Pro. Tingnan sa ibaba ang mga link sa bVNC Pro at sa aming iba pang mga app.</string>
     <string name="ad_donate_text_rdp">Kailangan ng suporta ng Open Source na proyekto! Mag-donate sa amin sa pamamagitan ng pagbili ng aRDP Pro, na sumusuporta sa pag-redirect ng sound. Tingnan sa ibaba ang mga link sa aRDP Pro at sa aming iba pang mga app.</string>
-    <string name="ad_donate_text_spice">Para sa mga koneksyon sa Proxmox at oVirt, mangyaring mag-donate sa proyekto sa pamamagitan ng pagbili ng Opaque o aSPICE Pro. Ang Libreng bersyon ng aSPICE ay sumusuporta lamang sa mga direktang koneksyon sa mga KVM virtual machine. Tingnan sa ibaba ang mga link sa Opaque at aSPICE Pro, pati na rin ang aming iba pang mga app.</string>
+    <string name="ad_donate_text_spice">Para sa mga koneksyon sa Proxmox at oVirt, mangyaring mag-donate sa proyekto sa pamamagitan ng pagbili ng Opaque o SurrealSpice Pro. Ang Libreng bersyon ng SurrealSpice ay sumusuporta lamang sa mga direktang koneksyon sa mga KVM virtual machine. Tingnan sa ibaba ang mga link sa Opaque at SurrealSpice Pro, pati na rin ang aming iba pang mga app.</string>
 
     <string name="address_caption">VNC Server</string>
     <string name="address_caption_hint">VNC Server</string>
@@ -491,7 +491,7 @@ Kung naghahanap kayo ng mabilis na performance boost, subukang itakda ang Color 
     <string name="pro_feature_intro">Mukhang gumagamit kayo ng Pro feature. Mangyaring suportahan ang proyekto sa pamamagitan ng pagbili ng Pro na bersyon na may suporta para sa feature na ito. Mangyaring suriin ang intro dialog para sa mga link sa tamang app.</string>
     <string name="pro_feature_generic">Mukhang gumagamit kayo ng Pro feature. Mangyaring suportahan ang proyekto sa pamamagitan ng pagbili ng Pro na bersyon na may suporta para sa feature na ito. Ang isang link sa Pro na bersyon ay available sa start dialog.</string>
     <string name="pro_feature_rdp">Mukhang sinubukan ninyong buksan ang isang .rdp file na isang Pro feature. Mangyaring suportahan ang proyekto sa pamamagitan ng pagbili ng aRDP Pro, na sumusuporta sa mga .rdp file. Ang isang link sa bersyon ng aRDP Pro ay available sa start dialog.</string>
-    <string name="pro_feature_spice">Mukhang sinubukan ninyong buksan ang isang .vv file. Kung nais ninyong i-save ang mga koneksyon sa Proxmox o oVirt nang direkta sa loob ng app at gusto ring buksan ang mga .vv file, isaalang-alang ang pagbili ng Opaque. Kung kailangan lamang ninyo ng suporta sa .vv file, maaari kayong kumuha ng aSPICE Pro. Hanapin ang mga link sa parehong app sa start dialog.</string>
+    <string name="pro_feature_spice">Mukhang sinubukan ninyong buksan ang isang .vv file. Kung nais ninyong i-save ang mga koneksyon sa Proxmox o oVirt nang direkta sa loob ng app at gusto ring buksan ang mga .vv file, isaalang-alang ang pagbili ng Opaque. Kung kailangan lamang ninyo ng suporta sa .vv file, maaari kayong kumuha ng SurrealSpice Pro. Hanapin ang mga link sa parehong app sa start dialog.</string>
 
     <string name="rdp_address_caption_hint">RDP Server</string>
     <string name="rdp_adv_console_mode">Console Mode</string>
@@ -691,10 +691,10 @@ Kapag nagdagdag o nag-edit kayo ng koneksyon, makikita ninyo ang pahina ng confi
         <item>@string/connection_type_spice_over_ssh</item>
     </string-array>
     <string name="spice_intro_text">
-Salamat sa inyong suporta sa aSPICE at sa open-source software sa pangkalahatan! Para sa tulong sa paggamit ng aSPICE, tingnan ang mga item na Tulong sa Menu, at ang paglalarawan ng app sa market.
+Salamat sa inyong suporta sa SurrealSpice at sa open-source software sa pangkalahatan! Para sa tulong sa paggamit ng SurrealSpice, tingnan ang mga item na Tulong sa Menu, at ang paglalarawan ng app sa market.
 &lt;br&gt;
 &lt;br&gt;
-Ang kasalukuyang listahan ng mga feature ng aSPICE ay kinabibilangan ng:
+Ang kasalukuyang listahan ng mga feature ng SurrealSpice ay kinabibilangan ng:
 &lt;br&gt;
 - Plain SPICE, SPICE na naka-tunnel sa pamamagitan ng SSH.
 &lt;br&gt;
@@ -744,7 +744,7 @@ Mga kilalang isyu:
 - Hindi nagpapadala ng ilang simbolo ang send text.
 &lt;br&gt;
 </string>
-    <string name="spice_intro_title">aSPICE: Intuitive, secure SPICE client</string>
+    <string name="spice_intro_title">SurrealSpice: Intuitive, secure SPICE client</string>
     <string name="spice_connection_screen_help_text" tools:ignore="TypographyOther">"
 Kapag nagdagdag o nag-edit kayo ng koneksyon, makikita ninyo ang pahina ng configuration ng koneksyon. Dito maaari kayong mag-set up ng bagong SPICE koneksyon, o pumili ng mayroon nang isa. Sa itaas ay isang button na nagbibigay-daan sa inyong i-save ang koneksyon. Sa ibaba nito ay kung saan ninyo iko-configure ang inyong koneksyon.
 

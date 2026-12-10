@@ -36,7 +36,7 @@ import java.util.Map;
 import java.util.Set;
 
 /**
- * Characterizes the scan codes aSPICE sends for keys that every SPICE layout map shares.
+ * Characterizes the scan codes SurrealSpice sends for keys that every SPICE layout map shares.
  */
 @RunWith(RobolectricTestRunner.class)
 public class SpiceLayoutMapsTest {

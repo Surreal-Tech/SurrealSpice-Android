@@ -5,7 +5,7 @@
     <string name="pref_keyboard_type_label_TYPE_NULL">Chaguomsingi (TYPE_NULL)</string>
     <string name="ad_donate_text2">Toleo la Pro hukuruhusu kuzima kidirisha hiki na kukupa ufikiaji wa vipengele vya ziada.</string>
     <string name="snap_one_to_one">Imepunguzwa hadi kukuza 1:1</string>
-    <string name="spice_intro_title">aSPICE: Intuitive, mteja salama wa SPICE</string>
+    <string name="spice_intro_title">SurrealSpice: Intuitive, mteja salama wa SPICE</string>
     <string name="auto_x_title">Sanidi AutoX</string>
     <string name="error_ovirt_auth_failure">Kushindwa kwa uthibitishaji. Tafadhali angalia mtumiaji na nenosiri ulilopewa.</string>
     <string name="ad_donate_text1">Gusa hapa ili kusaidia mradi kwa mchango mdogo kwa kununua toleo la Pro.</string>
@@ -467,7 +467,7 @@ Masuala yanayojulikana:</string>
     <string name="no_application_to_handle_vpn">Muunganisho huu umewekwa ili kuzindua VPN kupitia programu ya nje. Unahitaji kusakinisha programu kama Morpheusly ili kuizindua.</string>
     <string name="port_caption_ssh">Mlango wa SSH</string>
     <string name="arrow_down">Mshale wa Chini</string>
-    <string name="pro_feature_spice">Inaonekana ulijaribu kufungua faili ya .vv. Ikiwa ungependa kuhifadhi miunganisho kwenye Proxmox au oVirt moja kwa moja ndani ya programu na pia unataka kufungua faili za .vv, zingatia kununua Opaque. Ikiwa unahitaji tu usaidizi wa faili ya .vv, unaweza kupata aSPICE Pro. Pata viungo vya programu zote mbili kwenye kidirisha cha kuanza.</string>
+    <string name="pro_feature_spice">Inaonekana ulijaribu kufungua faili ya .vv. Ikiwa ungependa kuhifadhi miunganisho kwenye Proxmox au oVirt moja kwa moja ndani ya programu na pia unataka kufungua faili za .vv, zingatia kununua Opaque. Ikiwa unahitaji tu usaidizi wa faili ya .vv, unaweza kupata SurrealSpice Pro. Pata viungo vya programu zote mbili kwenye kidirisha cha kuanza.</string>
     <string name="error_vnc_unable_to_connect">Muunganisho kwa seva ya VNC umeshindwa kwa sababu:</string>
     <string name="rdp_password_hint">Nenosiri la RDP</string>
     <string name="custom_ca_paste">Bandika (ikiwa hauingii) CA hapa</string>
@@ -480,7 +480,7 @@ Masuala yanayojulikana:</string>
     <string name="single_right">Hali ya kuburuta kulia - telezesha kidole ili kuburuta/kuchagua, inua kidole ili kuacha</string>
     <string name="error_ssh_pwd_auth_fail">Imeshindwa kuthibitisha kwa seva ya SSH kwa nenosiri. Tafadhali angalia jina lako la mtumiaji la SSH, na nenosiri la SSH.</string>
     <string name="select_vm_title">Chagua Mashine ya Kweli</string>
-    <string name="ad_donate_text_spice">Kwa miunganisho ya Proxmox na oVirt, tafadhali changia mradi kwa kununua Opaque au aSPICE Pro. Toleo la Bila malipo la aSPICE linaauni miunganisho ya moja kwa moja kwa mashine pepe za KVM pekee. Tazama hapa chini kwa viungo vya Opaque na aSPICE Pro, pamoja na programu zetu zingine.</string>
+    <string name="ad_donate_text_spice">Kwa miunganisho ya Proxmox na oVirt, tafadhali changia mradi kwa kununua Opaque au SurrealSpice Pro. Toleo la Bila malipo la SurrealSpice linaauni miunganisho ya moja kwa moja kwa mashine pepe za KVM pekee. Tazama hapa chini kwa viungo vya Opaque na SurrealSpice Pro, pamoja na programu zetu zingine.</string>
     <string name="enter_password">Tafadhali weka nenosiri</string>
     <string name="main_screen_help_text">Programu inapozinduliwa inaonyesha skrini iliyo na miunganisho iliyohifadhiwa juu yake.
 
@@ -568,10 +568,10 @@ Hatimaye, unaweza kutumia sehemu ya Viunganishi vya Utafutaji ili kupata miungan
     <string name="vnc_connection_settings">Mipangilio ya Muunganisho wa VNC</string>
     <string name="master_password_enable">🔒 Washa Nenosiri Kuu</string>
     <string name="new_list_button">Orodha Mpya</string>
-    <string name="spice_intro_text">Asante kwa kusaidia aSPICE na programu huria kwa ujumla! Kwa usaidizi wa kutumia aSPICE, angalia Vipengee vya Usaidizi kwenye Menyu, na maelezo ya programu kwenye soko.
+    <string name="spice_intro_text">Asante kwa kusaidia SurrealSpice na programu huria kwa ujumla! Kwa usaidizi wa kutumia SurrealSpice, angalia Vipengee vya Usaidizi kwenye Menyu, na maelezo ya programu kwenye soko.
 &lt;br&gt;
 &lt;br&gt;
-Orodha ya sasa ya vipengele vya aSPICE inajumuisha:
+Orodha ya sasa ya vipengele vya SurrealSpice inajumuisha:
 &lt;br&gt;
 - Spice isiyo na maana, SPICE imetundikwa juu ya SSH.
 &lt;br&gt;

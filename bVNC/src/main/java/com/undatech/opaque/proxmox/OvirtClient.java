@@ -40,6 +40,7 @@ public class OvirtClient extends RestClient {
         int code = getResponseCode();
         if (code == HttpURLConnection.HTTP_OK) {
             JSONObject data = new JSONObject(getResponse());
+            clearResponse();
             accessToken = data.getString("access_token");
         } else if (code == HttpURLConnection.HTTP_UNAUTHORIZED || code == HttpURLConnection.HTTP_BAD_REQUEST) {
             throw new LoginException(getErrorMessage());

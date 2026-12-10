@@ -5,7 +5,7 @@
     <string name="pref_keyboard_type_label_TYPE_NULL">Lalai (TYPE_NULL)</string>
     <string name="ad_donate_text2">Versi Pro membolehkan anda melumpuhkan dialog ini dan memberi anda akses kepada ciri tambahan.</string>
     <string name="snap_one_to_one">Dipetik ke zum 1:1</string>
-    <string name="spice_intro_title">aSPICE: Pelanggan SPICE yang intuitif dan selamat</string>
+    <string name="spice_intro_title">SurrealSpice: Pelanggan SPICE yang intuitif dan selamat</string>
     <string name="auto_x_title">Konfigurasikan AutoX</string>
     <string name="error_ovirt_auth_failure">Kegagalan pengesahan. Sila semak pengguna dan kata laluan yang disediakan.</string>
     <string name="ad_donate_text1">Ketik di sini untuk menyokong projek dengan sumbangan kecil dengan membeli versi Pro.</string>
@@ -467,7 +467,7 @@ Isu yang diketahui:</string>
     <string name="no_application_to_handle_vpn">Sambungan ini ditetapkan untuk melancarkan VPN melalui aplikasi luaran. Anda perlu memasang aplikasi seperti Morpheusly untuk melancarkannya.</string>
     <string name="port_caption_ssh">Pelabuhan SSH</string>
     <string name="arrow_down">Anak panah ke bawah</string>
-    <string name="pro_feature_spice">Nampaknya anda cuba membuka fail .vv. Jika anda ingin menyimpan sambungan ke Proxmox atau oVirt terus di dalam apl dan juga ingin membuka fail .vv, pertimbangkan untuk membeli Legap. Jika anda hanya memerlukan sokongan fail .vv, anda boleh mendapatkan aSPICE Pro. Cari pautan ke kedua-dua apl dalam dialog mula.</string>
+    <string name="pro_feature_spice">Nampaknya anda cuba membuka fail .vv. Jika anda ingin menyimpan sambungan ke Proxmox atau oVirt terus di dalam apl dan juga ingin membuka fail .vv, pertimbangkan untuk membeli Legap. Jika anda hanya memerlukan sokongan fail .vv, anda boleh mendapatkan SurrealSpice Pro. Cari pautan ke kedua-dua apl dalam dialog mula.</string>
     <string name="error_vnc_unable_to_connect">Sambungan ke pelayan VNC gagal dengan sebab:</string>
     <string name="rdp_password_hint">Kata Laluan RDP</string>
     <string name="custom_ca_paste">Tampal (jika tidak mengimport) CA di sini</string>
@@ -480,7 +480,7 @@ Isu yang diketahui:</string>
     <string name="single_right">Mod seret kanan - leret untuk seret/pilih, angkat jari untuk berhenti</string>
     <string name="error_ssh_pwd_auth_fail">Gagal untuk mengesahkan ke pelayan SSH dengan kata laluan. Sila semak nama pengguna SSH anda, dan kata laluan SSH.</string>
     <string name="select_vm_title">Pilih Mesin Maya</string>
-    <string name="ad_donate_text_spice">Untuk sambungan Proxmox dan oVirt, sila derma kepada projek dengan membeli Opaque atau aSPICE Pro. Versi Percuma aSPICE hanya menyokong sambungan terus ke mesin maya KVM. Lihat di bawah untuk pautan ke Opaque dan aSPICE Pro, serta apl kami yang lain.</string>
+    <string name="ad_donate_text_spice">Untuk sambungan Proxmox dan oVirt, sila derma kepada projek dengan membeli Opaque atau SurrealSpice Pro. Versi Percuma SurrealSpice hanya menyokong sambungan terus ke mesin maya KVM. Lihat di bawah untuk pautan ke Opaque dan SurrealSpice Pro, serta apl kami yang lain.</string>
     <string name="enter_password">Sila masukkan kata laluan</string>
     <string name="main_screen_help_text">Apabila aplikasi dilancarkan ia memaparkan skrin dengan sambungan yang disimpan padanya.
 
@@ -568,10 +568,10 @@ Akhir sekali, anda boleh menggunakan medan Carian Sambungan untuk mencari sambun
     <string name="vnc_connection_settings">Tetapan Sambungan VNC</string>
     <string name="master_password_enable">🔒 Dayakan Kata Laluan Induk</string>
     <string name="new_list_button">Senarai Baru</string>
-    <string name="spice_intro_text">Terima kasih kerana menyokong aSPICE dan perisian sumber terbuka secara umum! Untuk mendapatkan bantuan menggunakan aSPICE, lihat item Bantuan dalam Menu dan perihalan apl di pasaran.
+    <string name="spice_intro_text">Terima kasih kerana menyokong SurrealSpice dan perisian sumber terbuka secara umum! Untuk mendapatkan bantuan menggunakan SurrealSpice, lihat item Bantuan dalam Menu dan perihalan apl di pasaran.
 &lt;br&gt;
 &lt;br&gt;
-Senarai semasa ciri aSPICE termasuk:
+Senarai semasa ciri SurrealSpice termasuk:
 &lt;br&gt;
 - SPICE Biasa, SPICE terowong atas SSH.
 &lt;br&gt;

@@ -5,7 +5,7 @@
     <string name="pref_keyboard_type_label_TYPE_NULL">Predvolené (TYPE_NULL)</string>
     <string name="ad_donate_text2">Verzia Pro vám umožňuje zakázať toto dialógové okno a poskytuje vám prístup k ďalším funkciám.</string>
     <string name="snap_one_to_one">Prichytené na priblíženie 1:1</string>
-    <string name="spice_intro_title">aSPICE: Intuitívny, bezpečný klient SPICE</string>
+    <string name="spice_intro_title">SurrealSpice: Intuitívny, bezpečný klient SPICE</string>
     <string name="auto_x_title">Nakonfigurujte AutoX</string>
     <string name="error_ovirt_auth_failure">Zlyhanie overenia. Skontrolujte poskytnutého používateľa a heslo.</string>
     <string name="ad_donate_text1">Klepnutím sem podporíte projekt malým darom zakúpením verzie Pro.</string>
@@ -467,7 +467,7 @@ a) RDP, ktorý sa pripája priamo k počítaču cez protokol RDP.
     <string name="no_application_to_handle_vpn">Toto pripojenie je nastavené na spustenie VPN cez externú aplikáciu. Na spustenie si musíte nainštalovať aplikáciu ako Morpheusly.</string>
     <string name="port_caption_ssh">Port SSH</string>
     <string name="arrow_down">Šípka dole</string>
-    <string name="pro_feature_spice">Zdá sa, že ste sa pokúsili otvoriť súbor .vv. Ak chcete uložiť pripojenia k Proxmox alebo oVirt priamo v aplikácii a tiež chcete otvárať súbory .vv, zvážte nákup Opaque. Ak potrebujete iba podporu pre súbory .vv, môžete získať aSPICE Pro. V úvodnom dialógovom okne nájdite odkazy na obe aplikácie.</string>
+    <string name="pro_feature_spice">Zdá sa, že ste sa pokúsili otvoriť súbor .vv. Ak chcete uložiť pripojenia k Proxmox alebo oVirt priamo v aplikácii a tiež chcete otvárať súbory .vv, zvážte nákup Opaque. Ak potrebujete iba podporu pre súbory .vv, môžete získať SurrealSpice Pro. V úvodnom dialógovom okne nájdite odkazy na obe aplikácie.</string>
     <string name="error_vnc_unable_to_connect">Pripojenie k serveru VNC zlyhalo z dôvodu:</string>
     <string name="rdp_password_hint">Heslo RDP</string>
     <string name="custom_ca_paste">Sem vložte (ak neimportujete) CA</string>
@@ -480,7 +480,7 @@ a) RDP, ktorý sa pripája priamo k počítaču cez protokol RDP.
     <string name="single_right">Režim potiahnutia doprava – potiahnutím potiahnete/vyberiete, zdvihnutím prsta zastavíte</string>
     <string name="error_ssh_pwd_auth_fail">Overenie na serveri SSH pomocou hesla zlyhalo. Skontrolujte svoje používateľské meno SSH a heslo SSH.</string>
     <string name="select_vm_title">Vyberte Virtuálny stroj</string>
-    <string name="ad_donate_text_spice">Pre pripojenia Proxmox a oVirt prispejte na projekt kúpou Opaque alebo aSPICE Pro. Bezplatná verzia aSPICE podporuje iba priame pripojenia k virtuálnym strojom KVM. Nižšie nájdete odkazy na Opaque a aSPICE Pro, ako aj na naše ďalšie aplikácie.</string>
+    <string name="ad_donate_text_spice">Pre pripojenia Proxmox a oVirt prispejte na projekt kúpou Opaque alebo SurrealSpice Pro. Bezplatná verzia SurrealSpice podporuje iba priame pripojenia k virtuálnym strojom KVM. Nižšie nájdete odkazy na Opaque a SurrealSpice Pro, ako aj na naše ďalšie aplikácie.</string>
     <string name="enter_password">Zadajte heslo</string>
     <string name="main_screen_help_text">Po spustení aplikácie sa zobrazí obrazovka s uloženými pripojeniami.
 
@@ -567,10 +567,10 @@ Nakoniec môžete použiť pole Hľadať spojenia na rýchle vyhľadanie spojen�
     <string name="vnc_connection_settings">Nastavenia pripojenia VNC</string>
     <string name="master_password_enable">🔒 Povoľte hlavné heslo</string>
     <string name="new_list_button">Nový zoznam</string>
-    <string name="spice_intro_text">Ďakujeme za podporu aSPICE a softvéru s otvoreným zdrojovým kódom všeobecne! Ak potrebujete pomoc s používaním aSPICE, pozrite si položky Pomocníka v ponuke a popis aplikácie na trhu.
+    <string name="spice_intro_text">Ďakujeme za podporu SurrealSpice a softvéru s otvoreným zdrojovým kódom všeobecne! Ak potrebujete pomoc s používaním SurrealSpice, pozrite si položky Pomocníka v ponuke a popis aplikácie na trhu.
 &lt;br&gt;
 &lt;br&gt;
-Aktuálny zoznam funkcií aSPICE zahŕňa:
+Aktuálny zoznam funkcií SurrealSpice zahŕňa:
 &lt;br&gt;
 - Obyčajné SPICE, SPICE tunelované cez SSH.
 &lt;br&gt;

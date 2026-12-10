@@ -7,6 +7,10 @@
         android:key="preferenceSpacerTop" />
     <SwitchPreferenceCompat
         android:defaultValue="false"
+        android:key="darkMode"
+        android:title="@string/dark_mode" />
+    <SwitchPreferenceCompat
+        android:defaultValue="false"
         android:key="disableImmersive"
         android:title="@string/immersive_mode_disable" />
     <SwitchPreferenceCompat

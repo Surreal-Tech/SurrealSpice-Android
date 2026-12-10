@@ -83,7 +83,7 @@
     <string name="ad_donate_text2">使用Pro版本時，可以將這個對話框設定為無效，也可以存取追加功能。</string>
     <string name="ad_donate_text3">項目的詳細請參照以下客戶端應用用鏈接：</string>
     <string name="ad_donate_text_rdp">開源專案需要您的支持！請透過購買aRDP Pro進行捐贈，該版本支援聲音重新導向。請參閱下方的aRDP Pro及我們其他應用的連結。</string>
-    <string name="ad_donate_text_spice">如需連線Proxmox和oVirt，請透過購買Opaque或aSPICE Pro來支持本專案。aSPICE免費版僅支援直接連線KVM虛擬機。請參閱下方Opaque和aSPICE Pro以及我們其他應用的連結。</string>
+    <string name="ad_donate_text_spice">如需連線Proxmox和oVirt，請透過購買Opaque或SurrealSpice Pro來支持本專案。SurrealSpice免費版僅支援直接連線KVM虛擬機。請參閱下方Opaque和SurrealSpice Pro以及我們其他應用的連結。</string>
     <string name="ad_donate_text_vnc">開源專案需要您的支持！請透過購買bVNC Pro進行捐贈。請參閱下方的bVNC Pro及我們其他應用的連結。</string>
     <string name="ad_donate_spice_text1a">點選此處購買Opaque，儲存與Proxmox和oVirt的直接連線。還支援.vv檔案。</string>
     <string name="ad_donate_spice_text1b">點選此處購買Pro版本，可開啟.vv檔案。</string>
@@ -459,7 +459,7 @@ bVNC對應的功能如下：
     <string name="pro_feature_intro">您似乎正在使用Pro版功能。請購買支援此功能的Pro版本來支持本專案。請查看介紹對話框中正確應用的連結。</string>
     <string name="pro_feature_generic">您似乎正在使用Pro版功能。請購買支援此功能的Pro版本來支持本專案。在開始對話框中有Pro版本的連結。</string>
     <string name="pro_feature_rdp">您似乎嘗試開啟.rdp檔案，這是Pro版功能。請購買支援.rdp檔案的aRDP Pro來支持本專案。aRDP Pro的連結在開始對話框中。</string>
-    <string name="pro_feature_spice">您似乎嘗試開啟.vv檔案。如果您想在應用中直接儲存到Proxmox或oVirt的連線並開啟.vv檔案，請考慮購買Opaque。如果您只需要.vv檔案支援，可以購買aSPICE Pro。兩個應用的連結都在開始對話框中。</string>
+    <string name="pro_feature_spice">您似乎嘗試開啟.vv檔案。如果您想在應用中直接儲存到Proxmox或oVirt的連線並開啟.vv檔案，請考慮購買Opaque。如果您只需要.vv檔案支援，可以購買SurrealSpice Pro。兩個應用的連結都在開始對話框中。</string>
     <string name="rdp_address_caption_hint">RDP伺服器</string>
     <string name="rdp_adv_console_mode">控制台模式</string>
     <string name="rdp_adv_desktop_background">顯示桌面背景</string>
@@ -624,10 +624,10 @@ aRDP對應預定的功能：
         <item>@string/connection_type_spice_over_ssh</item>
     </string-array>
     <string name="spice_intro_text">
-感謝您支援aSPICE以及開源軟件！關於aSPICE的用法，請參照功能表中的幫助項目以及應用的說明。
+感謝您支援SurrealSpice以及開源軟件！關於SurrealSpice的用法，請參照功能表中的幫助項目以及應用的說明。
 &lt;br&gt;
 &lt;br&gt;
-aSPICE對應的功能如下：
+SurrealSpice對應的功能如下：
 &lt;br&gt;
 - Plain SPICE／經過SSH隧道的SPICE
 &lt;br&gt;
@@ -675,7 +675,7 @@ aSPICE對應的功能如下：
 - 有非對應文本發送
 &lt;br&gt;
   </string>
-    <string name="spice_intro_title">aSPICE：又直觀又安全的SPICE客戶端</string>
+    <string name="spice_intro_title">SurrealSpice：又直觀又安全的SPICE客戶端</string>
     <string name="spice_connection_screen_help_text" tools:ignore="TypographyOther">"
 新建或編輯連接時連接設定畫面會顯示出來。在此可以設置新的SPICE連接設定或選擇現有的連接。頂部有儲存連接的按鈕，下面可設定連接。
 

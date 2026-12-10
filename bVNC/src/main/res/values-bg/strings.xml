@@ -32,7 +32,7 @@
     <string name="error_x509_could_not_generate_signature">Не можа да се генерира SHA1 или MD5 подпис на сертификат. Не е намерен алгоритъм SHA1/MD5.</string>
     <string name="left_handed_mode">Режим за лява ръка</string>
     <string name="ssh_x11vnc_customize">Конфигурирайте AutoX</string>
-    <string name="spice_intro_title">aSPICE: Интуитивен, защитен SPICE клиент</string>
+    <string name="spice_intro_title">SurrealSpice: Интуитивен, защитен SPICE клиент</string>
     <string name="mouse_follow_pan">Мишката следва пан</string>
     <string name="input_method_direct_swipe_pan">Директно, плъзгане на панорама</string>
     <string name="error_ssh_port_forwarding_failure">Не може да се настрои пренасочването на портове за тунелиране на VNC трафик през SSH. Моля, уверете се, че вашият SSH сървър е конфигуриран да позволява пренасочване на портове и опитайте отново.</string>
@@ -137,7 +137,7 @@
     <string name="manage_custom_ca_title">Управлявайте персонализиран CA</string>
     <string name="error_rdp_connection_failed">RDP връзката е неуспешна! Или мрежовата свързаност е прекъсната, RDP сървърът е изключен или деактивиран, или вашата сесия е поета.</string>
     <string name="address_caption_ssh_hint">SSH сървър</string>
-    <string name="ad_donate_text_spice">За Proxmox и oVirt връзки, моля, дарете за проекта, като закупите Opaque или aSPICE Pro. Безплатната версия на aSPICE поддържа само директни връзки към KVM виртуални машини. Вижте по-долу връзки към Opaque и aSPICE Pro, както и други наши приложения.</string>
+    <string name="ad_donate_text_spice">За Proxmox и oVirt връзки, моля, дарете за проекта, като закупите Opaque или SurrealSpice Pro. Безплатната версия на SurrealSpice поддържа само директни връзки към KVM виртуални машини. Вижте по-долу връзки към Opaque и SurrealSpice Pro, както и други наши приложения.</string>
     <string name="spice_connection_screen_help_text">Когато добавите или редактирате връзка, ще видите страница за конфигурация на връзката. Тук можете да настроите нова SPICE връзка или да изберете вече съществуваща. В горната част има бутон, който ви позволява да запазите връзката. По-долу е мястото, където конфигурирате връзката си.
 
 - Тип връзка: Тук избирате типа връзка SPICE. Наличните типове връзки са:
@@ -629,7 +629,7 @@ SSH двойка ключове все още не е генерирана!Мо�
     <string name="advanced_settings">
 Разширени настройки</string>
     <string name="pro_feature_spice">
-Изглежда, че сте се опитали да отворите .vv файл. Ако искате да запазите връзки към Proxmox или oVirt направо в приложението и също така искате да отваряте .vv файлове, помислете за закупуване на Opaque. Ако имате нужда само от поддръжка на .vv файлове, можете да получите aSPICE Pro. Намерете връзки към двете приложения в стартовия диалог.</string>
+Изглежда, че сте се опитали да отворите .vv файл. Ако искате да запазите връзки към Proxmox или oVirt направо в приложението и също така искате да отваряте .vv файлове, помислете за закупуване на Opaque. Ако имате нужда само от поддръжка на .vv файлове, можете да получите SurrealSpice Pro. Намерете връзки към двете приложения в стартовия диалог.</string>
     <string name="error_failed_to_download_https">
 Неуспешно изтегляне на файл през HTTPS. Може би вашият сертификат на сървъра е ненадежден (с изтекла валидност или самоподписан) или вашият сървър е недостъпен.</string>
     <string name="nickname_caption">
@@ -794,10 +794,10 @@ R-Alt като ISO L3 Shift (само VNC)</string>
     <string name="pan_follow_mouse">
 Панорама следва мишката</string>
     <string name="spice_intro_text">
-Благодарим ви, че подкрепяте aSPICE и софтуера с отворен код като цяло!За помощ при използването на aSPICE вижте елементите за помощ в менюто и описанието на приложението в пазара.
+Благодарим ви, че подкрепяте SurrealSpice и софтуера с отворен код като цяло!За помощ при използването на SurrealSpice вижте елементите за помощ в менюто и описанието на приложението в пазара.
 &lt;br&gt;
 &lt;br&gt;
-Текущият списък с функции на aSPICE включва:
+Текущият списък с функции на SurrealSpice включва:
 &lt;br&gt;
 - Обикновен SPICE, SPICE тунелиран през SSH.
 &lt;br&gt;

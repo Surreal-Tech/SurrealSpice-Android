@@ -36,7 +36,7 @@ android {
         targetCompatibility JavaVersion.VERSION_21
     }
 
-    namespace 'com.iiordanov.aSPICE'
+    namespace 'com.surrealtech.surrealspice.free'
     lint {
         disable 'Instantiatable'
     }
